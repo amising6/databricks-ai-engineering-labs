@@ -1,0 +1,13 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0 -- /home/user/personal-learning/databricks-ai-engineering-labs/.venv-databricks/bin/python
+cachedir: .pytest_cache
+rootdir: /home/user/personal-learning/databricks-ai-engineering-labs/01-structured-outputs
+plugins: langsmith-0.16.2, anyio-4.16.0
+collecting ... collected 4 items
+
+insurance_lab/test_studio_ui.py::test_overview_loads PASSED              [ 25%]
+insurance_lab/test_studio_ui.py::test_all_pages_load PASSED              [ 50%]
+insurance_lab/test_studio_ui.py::test_demo_plan_generation PASSED        [ 75%]
+insurance_lab/test_studio_ui.py::test_approval_and_execution PASSED      [100%]
+
+============================== 4 passed in 5.26s ===============================

@@ -1,0 +1,58 @@
+{
+  "seed": 42,
+  "total_business_records": 185000,
+  "total_injected_defects": 2100,
+  "distinct_injected_defect_rows": 1600,
+  "defects": [
+    {
+      "table": "claims",
+      "defect_type": "INVALID_STATUS",
+      "count": 125
+    },
+    {
+      "table": "claims",
+      "defect_type": "NEGATIVE_AMOUNT",
+      "count": 500
+    },
+    {
+      "table": "claims",
+      "defect_type": "ORPHAN_POLICY",
+      "count": 200
+    },
+    {
+      "table": "customers",
+      "defect_type": "INVALID_EMAIL",
+      "count": 200
+    },
+    {
+      "table": "customers",
+      "defect_type": "NULL_ID",
+      "count": 100
+    },
+    {
+      "table": "payments",
+      "defect_type": "NEGATIVE_AMOUNT",
+      "count": 500
+    },
+    {
+      "table": "payments",
+      "defect_type": "ORPHAN_CLAIM",
+      "count": 200
+    },
+    {
+      "table": "policies",
+      "defect_type": "DUPLICATE_ID",
+      "count": 100
+    },
+    {
+      "table": "policies",
+      "defect_type": "INVALID_DATE_RANGE",
+      "count": 125
+    },
+    {
+      "table": "policies",
+      "defect_type": "ORPHAN_CUSTOMER",
+      "count": 50
+    }
+  ]
+}

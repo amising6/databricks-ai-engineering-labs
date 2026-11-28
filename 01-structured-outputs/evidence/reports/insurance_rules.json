@@ -1,0 +1,135 @@
+{
+  "customers": [
+    {
+      "name": "customer_id_completeness",
+      "criticality": "error",
+      "check": {
+        "function": "is_not_null",
+        "arguments": {
+          "column": "customer_id"
+        }
+      }
+    },
+    {
+      "name": "customer_email_validity",
+      "criticality": "error",
+      "check": {
+        "function": "is_valid_email",
+        "arguments": {
+          "column": "email"
+        }
+      }
+    }
+  ],
+  "policies": [
+    {
+      "name": "policy_id_uniqueness",
+      "criticality": "error",
+      "check": {
+        "function": "is_unique",
+        "arguments": {
+          "columns": [
+            "policy_id"
+          ]
+        }
+      }
+    },
+    {
+      "name": "policy_date_validity",
+      "criticality": "error",
+      "check": {
+        "function": "sql_expression",
+        "arguments": {
+          "expression": "effective_date < expiration_date"
+        }
+      }
+    },
+    {
+      "name": "policy_customer_integrity",
+      "criticality": "error",
+      "check": {
+        "function": "foreign_key",
+        "arguments": {
+          "columns": [
+            "customer_id"
+          ],
+          "ref_columns": [
+            "customer_id"
+          ],
+          "ref_df_name": "customers"
+        }
+      }
+    }
+  ],
+  "claims": [
+    {
+      "name": "claim_amount_validity",
+      "criticality": "error",
+      "check": {
+        "function": "is_not_less_than",
+        "arguments": {
+          "column": "claim_amount",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "name": "claim_status_validity",
+      "criticality": "error",
+      "check": {
+        "function": "sql_expression",
+        "arguments": {
+          "expression": "claim_status IN ('OPEN', 'CLOSED', 'PENDING')",
+          "columns": [
+            "claim_status"
+          ]
+        }
+      }
+    },
+    {
+      "name": "claim_policy_integrity",
+      "criticality": "error",
+      "check": {
+        "function": "foreign_key",
+        "arguments": {
+          "columns": [
+            "policy_id"
+          ],
+          "ref_columns": [
+            "policy_id"
+          ],
+          "ref_df_name": "policies"
+        }
+      }
+    }
+  ],
+  "payments": [
+    {
+      "name": "payment_amount_validity",
+      "criticality": "error",
+      "check": {
+        "function": "is_not_less_than",
+        "arguments": {
+          "column": "payment_amount",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "name": "payment_claim_integrity",
+      "criticality": "error",
+      "check": {
+        "function": "foreign_key",
+        "arguments": {
+          "columns": [
+            "claim_id"
+          ],
+          "ref_columns": [
+            "claim_id"
+          ],
+          "ref_df_name": "claims"
+        }
+      }
+    }
+  ]
+}

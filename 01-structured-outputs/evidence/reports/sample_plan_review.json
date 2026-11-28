@@ -1,0 +1,48 @@
+{
+  "status": "PENDING_APPROVAL",
+  "plan": {
+    "rules": [
+      {
+        "table": "claims",
+        "rule_id": "claim_amount_validity"
+      },
+      {
+        "table": "claims",
+        "rule_id": "claim_policy_integrity"
+      }
+    ]
+  },
+  "compiled_rules": {
+    "claims": [
+      {
+        "name": "claim_amount_validity",
+        "criticality": "error",
+        "check": {
+          "function": "is_not_less_than",
+          "arguments": {
+            "column": "claim_amount",
+            "limit": 0
+          }
+        }
+      },
+      {
+        "name": "claim_policy_integrity",
+        "criticality": "error",
+        "check": {
+          "function": "foreign_key",
+          "arguments": {
+            "columns": [
+              "policy_id"
+            ],
+            "ref_columns": [
+              "policy_id"
+            ],
+            "ref_df_name": "policies"
+          }
+        }
+      }
+    ]
+  },
+  "fingerprint": "9d3c67f768464d0e73de3fbcf981c5ae5b0b43d1d29ba040e4ccf1e5c6a96f68",
+  "duplicates_removed": 0
+}

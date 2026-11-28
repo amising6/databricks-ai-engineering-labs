@@ -1,0 +1,17 @@
+{
+  "table": "customers",
+  "engine": "Databricks Labs DQX",
+  "input_records": 10000,
+  "valid_records": 9800,
+  "quarantined_records": 200,
+  "expected_invalid_records": 200,
+  "true_positives": 200,
+  "false_positives": 0,
+  "false_negatives": 0,
+  "true_negatives": 9800,
+  "precision_pct": 100.0,
+  "recall_pct": 100.0,
+  "execution_seconds": 4.6,
+  "unexpected_row_ids": [],
+  "missed_row_ids": []
+}

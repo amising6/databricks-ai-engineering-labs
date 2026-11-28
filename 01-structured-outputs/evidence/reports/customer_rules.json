@@ -1,0 +1,22 @@
+[
+  {
+    "name": "customer_id_completeness",
+    "criticality": "error",
+    "check": {
+      "function": "is_not_null",
+      "arguments": {
+        "column": "customer_id"
+      }
+    }
+  },
+  {
+    "name": "customer_email_validity",
+    "criticality": "error",
+    "check": {
+      "function": "is_valid_email",
+      "arguments": {
+        "column": "email"
+      }
+    }
+  }
+]

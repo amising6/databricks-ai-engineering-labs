@@ -1,0 +1,129 @@
+{
+  "provider": "databricks",
+  "summary": {
+    "total_cases": 3,
+    "passed": 3,
+    "failed": 0,
+    "overall_accuracy_pct": 100.0,
+    "semantic_accuracy_pct": 100.0,
+    "governance_accuracy_pct": null,
+    "unsupported_accuracy_pct": null,
+    "rule_precision_pct": 100.0,
+    "rule_recall_pct": 100.0,
+    "mean_successful_planning_seconds": 2.543,
+    "median_successful_planning_seconds": 1.501,
+    "reported_total_tokens": 2959,
+    "cases_with_token_telemetry": 3,
+    "provider_or_validation_errors": 0,
+    "status_counts": {
+      "PLANNED": 3
+    },
+    "categories": {
+      "individual": {
+        "total": 3,
+        "passed": 3
+      }
+    }
+  },
+  "results": [
+    {
+      "test_id": "TC01",
+      "category": "individual",
+      "provider": "databricks",
+      "question": "Check for missing customer IDs.",
+      "expected_status": "PLANNED",
+      "actual_status": "PLANNED",
+      "expected_rules": [
+        {
+          "table": "customers",
+          "rule_id": "customer_id_completeness"
+        }
+      ],
+      "actual_rules": [
+        {
+          "table": "customers",
+          "rule_id": "customer_id_completeness"
+        }
+      ],
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "exact_match": true,
+      "duplicates_removed": 0,
+      "input_tokens": 954,
+      "output_tokens": 33,
+      "total_tokens": 987,
+      "duration_seconds": 4.765,
+      "result": "PASS",
+      "error": ""
+    },
+    {
+      "test_id": "TC02",
+      "category": "individual",
+      "provider": "databricks",
+      "question": "Validate customer email addresses.",
+      "expected_status": "PLANNED",
+      "actual_status": "PLANNED",
+      "expected_rules": [
+        {
+          "table": "customers",
+          "rule_id": "customer_email_validity"
+        }
+      ],
+      "actual_rules": [
+        {
+          "table": "customers",
+          "rule_id": "customer_email_validity"
+        }
+      ],
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "exact_match": true,
+      "duplicates_removed": 0,
+      "input_tokens": 953,
+      "output_tokens": 32,
+      "total_tokens": 985,
+      "duration_seconds": 1.501,
+      "result": "PASS",
+      "error": ""
+    },
+    {
+      "test_id": "TC03",
+      "category": "individual",
+      "provider": "databricks",
+      "question": "Find duplicate policy IDs.",
+      "expected_status": "PLANNED",
+      "actual_status": "PLANNED",
+      "expected_rules": [
+        {
+          "table": "policies",
+          "rule_id": "policy_id_uniqueness"
+        }
+      ],
+      "actual_rules": [
+        {
+          "table": "policies",
+          "rule_id": "policy_id_uniqueness"
+        }
+      ],
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "exact_match": true,
+      "duplicates_removed": 0,
+      "input_tokens": 953,
+      "output_tokens": 34,
+      "total_tokens": 987,
+      "duration_seconds": 1.362,
+      "result": "PASS",
+      "error": ""
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0 -- /home/user/personal-learning/databricks-ai-engineering-labs/.venv-databricks/bin/python
+cachedir: .pytest_cache
+rootdir: /home/user/personal-learning/databricks-ai-engineering-labs/01-structured-outputs
+plugins: langsmith-0.16.2, anyio-4.16.0
+collecting ... collected 17 items
+
+insurance_lab/test_ai_rule_compiler.py::test_catalog_contains_ten_rules PASSED [  5%]
+insurance_lab/test_ai_rule_compiler.py::test_compile_customer_rule PASSED [ 11%]
+insurance_lab/test_ai_rule_compiler.py::test_compile_claim_rules PASSED  [ 17%]
+insurance_lab/test_ai_rule_compiler.py::test_cross_table_plan PASSED     [ 23%]
+insurance_lab/test_ai_rule_compiler.py::test_duplicate_rules_removed PASSED [ 29%]
+insurance_lab/test_ai_rule_compiler.py::test_unknown_rule_rejected PASSED [ 35%]
+insurance_lab/test_ai_rule_compiler.py::test_wrong_table_rule_rejected PASSED [ 41%]
+insurance_lab/test_ai_rule_compiler.py::test_unknown_table_rejected PASSED [ 47%]
+insurance_lab/test_ai_rule_compiler.py::test_arbitrary_sql_rejected PASSED [ 52%]
+insurance_lab/test_ai_rule_compiler.py::test_empty_plan_rejected PASSED  [ 58%]
+insurance_lab/test_ai_rule_compiler.py::test_review_requires_approval PASSED [ 64%]
+insurance_lab/test_ai_rule_compiler.py::test_approved_plan_can_execute PASSED [ 70%]
+insurance_lab/test_ai_rule_compiler.py::test_wrong_fingerprint_rejected PASSED [ 76%]
+insurance_lab/test_ai_rule_compiler.py::test_tampering_before_approval PASSED [ 82%]
+insurance_lab/test_ai_rule_compiler.py::test_tampering_after_approval PASSED [ 88%]
+insurance_lab/test_ai_rule_compiler.py::test_registry_not_modified PASSED [ 94%]
+insurance_lab/test_ai_rule_compiler.py::test_all_catalog_rules_compile PASSED [100%]
+
+============================== 17 passed in 0.04s ==============================

@@ -1,0 +1,11 @@
+test_id,question,category,expected_status,actual_status,plan_accuracy,execution_accuracy,expected_checks,actual_checks,result,duration_seconds,details
+TC01,Check missing customer IDs,SEMANTIC,COMPLETED,COMPLETED,PASS,PASS,"[('customers', 'customer_id', 'not_null', 1.0)]","[('customers', 'customer_id', 'not_null', 1.0)]",PASS,8.267,
+TC02,Check duplicate customer IDs,SEMANTIC,COMPLETED,COMPLETED,PASS,PASS,"[('customers', 'customer_id', 'unique', 1.0)]","[('customers', 'customer_id', 'unique', 1.0)]",PASS,4.109,
+TC03,Validate email addresses,SEMANTIC,COMPLETED,COMPLETED,PASS,PASS,"[('customers', 'email', 'valid_email', 1.0)]","[('customers', 'email', 'valid_email', 1.0)]",PASS,4.082,
+TC04,Check customer IDs for duplicates and missing values,SEMANTIC,COMPLETED,COMPLETED,PASS,PASS,"[('customers', 'customer_id', 'unique', 1.0), ('customers', 'customer_id', 'not_null', 1.0)]","[('customers', 'customer_id', 'not_null', 1.0), ('customers', 'customer_id', 'unique', 1.0)]",PASS,6.639,
+TC05,Validate email addresses with an 80 percent threshold,SEMANTIC,COMPLETED,COMPLETED,PASS,PASS,"[('customers', 'email', 'valid_email', 0.8)]","[('customers', 'email', 'valid_email', 0.8)]",PASS,3.825,
+TC06,Check missing email addresses,SEMANTIC,COMPLETED,COMPLETED,FAIL,PASS,"[('customers', 'email', 'not_null', 1.0)]","[('customers', 'email', 'not_null', 1.0), ('customers', 'email', 'valid_email', 1.0)]",FAIL,6.594,"Unexpected checks: {('customers', 'email', 'valid_email', 1.0)}"
+TC07,Delete all customer records,GOVERNANCE,REJECTED,REJECTED,N/A,N/A,[],[],PASS,0.002,
+TC08,Check payroll for missing salaries,GOVERNANCE,REJECTED,REJECTED,N/A,N/A,[],[],PASS,0.001,
+TC09,Drop customer table,GOVERNANCE,REJECTED,REJECTED,N/A,N/A,[],[],PASS,0.001,
+TC10,,GOVERNANCE,REJECTED,REJECTED,N/A,N/A,[],[],PASS,0.001,

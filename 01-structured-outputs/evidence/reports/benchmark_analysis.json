@@ -1,0 +1,102 @@
+{
+  "experiments": [
+    {
+      "experiment": "Local Llama V1",
+      "scenarios": 10,
+      "passed": 8,
+      "accuracy_pct": 80.0,
+      "semantic_accuracy_pct": 66.67,
+      "governance_accuracy_pct": 100.0,
+      "mean_latency": 5.18,
+      "median_latency": 3.841,
+      "p95_latency": 9.662,
+      "max_latency": 9.662,
+      "total_duration": 31.086
+    },
+    {
+      "experiment": "Local Llama V2",
+      "scenarios": 10,
+      "passed": 9,
+      "accuracy_pct": 90.0,
+      "semantic_accuracy_pct": 83.33,
+      "governance_accuracy_pct": 100.0,
+      "mean_latency": 5.586,
+      "median_latency": 5.351,
+      "p95_latency": 8.267,
+      "max_latency": 8.267,
+      "total_duration": 33.521
+    },
+    {
+      "experiment": "Local Qwen Initial",
+      "scenarios": 10,
+      "passed": 10,
+      "accuracy_pct": 100.0,
+      "semantic_accuracy_pct": 100.0,
+      "governance_accuracy_pct": 100.0,
+      "mean_latency": 6.194,
+      "median_latency": 4.063,
+      "p95_latency": 15.096,
+      "max_latency": 15.096,
+      "total_duration": 37.173
+    },
+    {
+      "experiment": "Local Qwen Unseen",
+      "scenarios": 15,
+      "passed": 15,
+      "accuracy_pct": 100.0,
+      "semantic_accuracy_pct": 100.0,
+      "governance_accuracy_pct": 100.0,
+      "mean_latency": 5.617,
+      "median_latency": 4.35,
+      "p95_latency": 8.962,
+      "max_latency": 8.962,
+      "total_duration": 56.181
+    },
+    {
+      "experiment": "Databricks Qwen Initial",
+      "scenarios": 10,
+      "passed": 10,
+      "accuracy_pct": 100.0,
+      "semantic_accuracy_pct": 100.0,
+      "governance_accuracy_pct": 100.0,
+      "mean_latency": 1.546,
+      "median_latency": 0.829,
+      "p95_latency": 4.976,
+      "max_latency": 4.976,
+      "total_duration": 9.284
+    },
+    {
+      "experiment": "Databricks Qwen Unseen",
+      "scenarios": 15,
+      "passed": 15,
+      "accuracy_pct": 100.0,
+      "semantic_accuracy_pct": 100.0,
+      "governance_accuracy_pct": 100.0,
+      "mean_latency": 13.219,
+      "median_latency": 0.931,
+      "p95_latency": 61.138,
+      "max_latency": 61.138,
+      "total_duration": 132.2
+    }
+  ],
+  "slow_requests": [
+    {
+      "experiment": "Local Qwen Initial",
+      "test_id": "TC01",
+      "request": "Check missing customer IDs",
+      "latency_seconds": 15.096
+    },
+    {
+      "experiment": "Databricks Qwen Unseen",
+      "test_id": "UT04",
+      "request": "Measure completeness of the email column",
+      "latency_seconds": 61.101
+    },
+    {
+      "experiment": "Databricks Qwen Unseen",
+      "test_id": "UT09",
+      "request": "Find null customer IDs and malformed emails",
+      "latency_seconds": 61.138
+    }
+  ]
+}

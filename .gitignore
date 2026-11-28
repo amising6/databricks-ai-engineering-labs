@@ -1,0 +1,59 @@
+
+# Python environments
+.venv*/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+.databrickscfg
+.databricks/
+.streamlit/secrets.toml
+*.pem
+*.key
+*.p12
+credentials.json
+
+# Generated datasets and outputs
+**/insurance_lab/data/
+**/insurance_lab/output/
+*.parquet
+*.db
+*.sqlite
+*.sqlite3
+
+# MLflow runtime artifacts
+mlruns/
+mlartifacts/
+mlflow_data/
+
+# Logs and backups
+*.log
+*.bak
+*.zip
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+
+# Additional development artifacts
+*.backup
+*.backup.*
+*.bak.*
+*.old
+*.tar
+*.tar.gz
+*.tgz
+*.class
+*.jar
+spark-warehouse/
+metastore_db/
+derby.log
+.coverage
+htmlcov/

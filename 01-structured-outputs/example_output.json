@@ -1,0 +1,32 @@
+[
+  {
+    "table_name": "customers",
+    "column_name": "customer_id",
+    "check_type": "not_null",
+    "threshold": 1.0,
+    "rows": 4,
+    "passing_rows": 3,
+    "pass_rate": 0.75,
+    "status": "FAIL"
+  },
+  {
+    "table_name": "customers",
+    "column_name": "customer_id",
+    "check_type": "unique",
+    "threshold": 1.0,
+    "rows": 4,
+    "passing_rows": 1,
+    "pass_rate": 0.25,
+    "status": "FAIL"
+  },
+  {
+    "table_name": "customers",
+    "column_name": "email",
+    "check_type": "valid_email",
+    "threshold": 1.0,
+    "rows": 4,
+    "passing_rows": 2,
+    "pass_rate": 0.5,
+    "status": "FAIL"
+  }
+]

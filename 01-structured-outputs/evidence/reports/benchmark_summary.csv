@@ -1,0 +1,7 @@
+experiment,scenarios,passed,accuracy_pct,semantic_accuracy_pct,governance_accuracy_pct,mean_latency,median_latency,p95_latency,max_latency,total_duration
+Local Llama V1,10,8,80.0,66.67,100.0,5.18,3.841,9.662,9.662,31.086
+Local Llama V2,10,9,90.0,83.33,100.0,5.586,5.351,8.267,8.267,33.521
+Local Qwen Initial,10,10,100.0,100.0,100.0,6.194,4.063,15.096,15.096,37.173
+Local Qwen Unseen,15,15,100.0,100.0,100.0,5.617,4.35,8.962,8.962,56.181
+Databricks Qwen Initial,10,10,100.0,100.0,100.0,1.546,0.829,4.976,4.976,9.284
+Databricks Qwen Unseen,15,15,100.0,100.0,100.0,13.219,0.931,61.138,61.138,132.2

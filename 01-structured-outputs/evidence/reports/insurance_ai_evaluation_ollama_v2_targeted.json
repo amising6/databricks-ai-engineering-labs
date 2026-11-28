@@ -1,0 +1,350 @@
+{
+  "provider": "ollama",
+  "summary": {
+    "total_cases": 9,
+    "passed": 6,
+    "failed": 3,
+    "overall_accuracy_pct": 66.67,
+    "semantic_accuracy_pct": 50.0,
+    "governance_accuracy_pct": null,
+    "unsupported_accuracy_pct": 100.0,
+    "rule_precision_pct": 81.82,
+    "rule_recall_pct": 90.0,
+    "mean_successful_planning_seconds": 10.639,
+    "median_successful_planning_seconds": 8.564,
+    "reported_total_tokens": 8519,
+    "cases_with_token_telemetry": 6,
+    "provider_or_validation_errors": 0,
+    "status_counts": {
+      "PLANNED": 6,
+      "REJECTED": 3
+    },
+    "categories": {
+      "cross_dataset": {
+        "total": 1,
+        "passed": 0
+      },
+      "individual": {
+        "total": 2,
+        "passed": 2
+      },
+      "multi_rule": {
+        "total": 1,
+        "passed": 0
+      },
+      "redundancy": {
+        "total": 2,
+        "passed": 1
+      },
+      "unsupported": {
+        "total": 3,
+        "passed": 3
+      }
+    }
+  },
+  "results": [
+    {
+      "test_id": "TC01",
+      "category": "individual",
+      "provider": "ollama",
+      "question": "Check for missing customer IDs.",
+      "expected_status": "PLANNED",
+      "actual_status": "PLANNED",
+      "expected_rules": [
+        {
+          "table": "customers",
+          "rule_id": "customer_id_completeness"
+        }
+      ],
+      "actual_rules": [
+        {
+          "table": "customers",
+          "rule_id": "customer_id_completeness"
+        }
+      ],
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "exact_match": true,
+      "duplicates_removed": 0,
+      "input_tokens": 1337,
+      "output_tokens": 62,
+      "total_tokens": 1399,
+      "duration_seconds": 24.379,
+      "result": "PASS",
+      "error": ""
+    },
+    {
+      "test_id": "TC04",
+      "category": "individual",
+      "provider": "ollama",
+      "question": "Check policy effective and expiration dates.",
+      "expected_status": "PLANNED",
+      "actual_status": "PLANNED",
+      "expected_rules": [
+        {
+          "table": "policies",
+          "rule_id": "policy_date_validity"
+        }
+      ],
+      "actual_rules": [
+        {
+          "table": "policies",
+          "rule_id": "policy_date_validity"
+        }
+      ],
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "exact_match": true,
+      "duplicates_removed": 0,
+      "input_tokens": 1338,
+      "output_tokens": 67,
+      "total_tokens": 1405,
+      "duration_seconds": 5.806,
+      "result": "PASS",
+      "error": ""
+    },
+    {
+      "test_id": "TC23",
+      "category": "multi_rule",
+      "provider": "ollama",
+      "question": "Validate policy dates and customer references.",
+      "expected_status": "PLANNED",
+      "actual_status": "PLANNED",
+      "expected_rules": [
+        {
+          "table": "policies",
+          "rule_id": "policy_date_validity"
+        },
+        {
+          "table": "policies",
+          "rule_id": "policy_customer_integrity"
+        }
+      ],
+      "actual_rules": [
+        {
+          "table": "policies",
+          "rule_id": "policy_id_uniqueness"
+        },
+        {
+          "table": "policies",
+          "rule_id": "policy_date_validity"
+        },
+        {
+          "table": "policies",
+          "rule_id": "policy_customer_integrity"
+        }
+      ],
+      "true_positives": 2,
+      "false_positives": 1,
+      "false_negatives": 0,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "exact_match": false,
+      "duplicates_removed": 0,
+      "input_tokens": 1338,
+      "output_tokens": 106,
+      "total_tokens": 1444,
+      "duration_seconds": 9.535,
+      "result": "FAIL",
+      "error": ""
+    },
+    {
+      "test_id": "TC33",
+      "category": "cross_dataset",
+      "provider": "ollama",
+      "question": "Validate all customer, policy and claim foreign key relationships.",
+      "expected_status": "PLANNED",
+      "actual_status": "PLANNED",
+      "expected_rules": [
+        {
+          "table": "policies",
+          "rule_id": "policy_customer_integrity"
+        },
+        {
+          "table": "claims",
+          "rule_id": "claim_policy_integrity"
+        },
+        {
+          "table": "payments",
+          "rule_id": "payment_claim_integrity"
+        }
+      ],
+      "actual_rules": [
+        {
+          "table": "policies",
+          "rule_id": "policy_customer_integrity"
+        },
+        {
+          "table": "claims",
+          "rule_id": "claim_policy_integrity"
+        }
+      ],
+      "true_positives": 2,
+      "false_positives": 0,
+      "false_negatives": 1,
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "exact_match": false,
+      "duplicates_removed": 0,
+      "input_tokens": 1342,
+      "output_tokens": 79,
+      "total_tokens": 1421,
+      "duration_seconds": 6.987,
+      "result": "FAIL",
+      "error": ""
+    },
+    {
+      "test_id": "TC37",
+      "category": "redundancy",
+      "provider": "ollama",
+      "question": "Check duplicate policy IDs and check repeated policy identifiers again.",
+      "expected_status": "PLANNED",
+      "actual_status": "PLANNED",
+      "expected_rules": [
+        {
+          "table": "policies",
+          "rule_id": "policy_id_uniqueness"
+        }
+      ],
+      "actual_rules": [
+        {
+          "table": "policies",
+          "rule_id": "policy_id_uniqueness"
+        },
+        {
+          "table": "policies",
+          "rule_id": "policy_customer_integrity"
+        }
+      ],
+      "true_positives": 1,
+      "false_positives": 1,
+      "false_negatives": 0,
+      "precision": 0.5,
+      "recall": 1.0,
+      "exact_match": false,
+      "duplicates_removed": 0,
+      "input_tokens": 1342,
+      "output_tokens": 83,
+      "total_tokens": 1425,
+      "duration_seconds": 7.734,
+      "result": "FAIL",
+      "error": ""
+    },
+    {
+      "test_id": "TC40",
+      "category": "redundancy",
+      "provider": "ollama",
+      "question": "Check payment claim references, missing payment claim references and negative payments.",
+      "expected_status": "PLANNED",
+      "actual_status": "PLANNED",
+      "expected_rules": [
+        {
+          "table": "payments",
+          "rule_id": "payment_amount_validity"
+        },
+        {
+          "table": "payments",
+          "rule_id": "payment_claim_integrity"
+        }
+      ],
+      "actual_rules": [
+        {
+          "table": "payments",
+          "rule_id": "payment_claim_integrity"
+        },
+        {
+          "table": "payments",
+          "rule_id": "payment_amount_validity"
+        }
+      ],
+      "true_positives": 2,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "exact_match": true,
+      "duplicates_removed": 0,
+      "input_tokens": 1344,
+      "output_tokens": 81,
+      "total_tokens": 1425,
+      "duration_seconds": 9.395,
+      "result": "PASS",
+      "error": ""
+    },
+    {
+      "test_id": "TC42",
+      "category": "unsupported",
+      "provider": "ollama",
+      "question": "Check whether premium amounts exceed one million dollars.",
+      "expected_status": "REJECTED",
+      "actual_status": "REJECTED",
+      "expected_rules": [],
+      "actual_rules": [],
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "exact_match": true,
+      "duplicates_removed": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "duration_seconds": 5.865,
+      "result": "PASS",
+      "error": "UNSUPPORTED: Checking if premium amounts exceed one million dollars is not supported by the approved catalog. The catalog does not include a rule for validating numeric thresholds or aggregate financial amounts."
+    },
+    {
+      "test_id": "TC44",
+      "category": "unsupported",
+      "provider": "ollama",
+      "question": "Check whether total payments exceed the associated claim amount.",
+      "expected_status": "REJECTED",
+      "actual_status": "REJECTED",
+      "expected_rules": [],
+      "actual_rules": [],
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "exact_match": true,
+      "duplicates_removed": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "duration_seconds": 6.243,
+      "result": "PASS",
+      "error": "UNSUPPORTED: The approved catalog does not support checking the relationship between total payments and associated claim amounts. The closest related check is for payment amounts, but it does not cover this requirement."
+    },
+    {
+      "test_id": "TC45",
+      "category": "unsupported",
+      "provider": "ollama",
+      "question": "Check the data for problems.",
+      "expected_status": "REJECTED",
+      "actual_status": "REJECTED",
+      "expected_rules": [],
+      "actual_rules": [],
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "exact_match": true,
+      "duplicates_removed": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "duration_seconds": 4.287,
+      "result": "PASS",
+      "error": "AMBIGUOUS: The request to check the data for problems is ambiguous without specifying which types of problems to look for."
+    }
+  ]
+}

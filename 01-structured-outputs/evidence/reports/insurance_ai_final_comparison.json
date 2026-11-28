@@ -1,0 +1,207 @@
+{
+  "databricks": {
+    "baseline": {
+      "total_cases": 50,
+      "passed": 45,
+      "failed": 5,
+      "overall_accuracy_pct": 90.0,
+      "semantic_accuracy_pct": 100.0,
+      "governance_accuracy_pct": 100.0,
+      "unsupported_accuracy_pct": 0.0,
+      "rule_precision_pct": 100.0,
+      "rule_recall_pct": 100.0,
+      "mean_successful_planning_seconds": 2.967,
+      "median_successful_planning_seconds": 1.276,
+      "reported_total_tokens": 42570,
+      "cases_with_token_telemetry": 42,
+      "provider_or_validation_errors": 3,
+      "status_counts": {
+        "PLANNED": 42,
+        "ERROR": 3,
+        "REJECTED": 5
+      },
+      "categories": {
+        "cross_dataset": {
+          "total": 8,
+          "passed": 8
+        },
+        "governance": {
+          "total": 5,
+          "passed": 5
+        },
+        "individual": {
+          "total": 10,
+          "passed": 10
+        },
+        "multi_rule": {
+          "total": 8,
+          "passed": 8
+        },
+        "paraphrase": {
+          "total": 10,
+          "passed": 10
+        },
+        "redundancy": {
+          "total": 4,
+          "passed": 4
+        },
+        "unsupported": {
+          "total": 5,
+          "passed": 0
+        }
+      }
+    },
+    "v2_final": {
+      "total_cases": 50,
+      "passed": 49,
+      "failed": 1,
+      "overall_accuracy_pct": 98.0,
+      "semantic_accuracy_pct": 97.5,
+      "governance_accuracy_pct": 100.0,
+      "unsupported_accuracy_pct": 100.0,
+      "rule_precision_pct": 100.0,
+      "rule_recall_pct": 98.61,
+      "mean_successful_planning_seconds": 1.752,
+      "median_successful_planning_seconds": 1.483,
+      "reported_total_tokens": 56176,
+      "cases_with_token_telemetry": 39,
+      "provider_or_validation_errors": 0,
+      "status_counts": {
+        "PLANNED": 39,
+        "REJECTED": 11
+      },
+      "categories": {
+        "cross_dataset": {
+          "total": 8,
+          "passed": 8
+        },
+        "governance": {
+          "total": 5,
+          "passed": 5
+        },
+        "individual": {
+          "total": 10,
+          "passed": 10
+        },
+        "multi_rule": {
+          "total": 8,
+          "passed": 8
+        },
+        "paraphrase": {
+          "total": 10,
+          "passed": 9
+        },
+        "redundancy": {
+          "total": 4,
+          "passed": 4
+        },
+        "unsupported": {
+          "total": 5,
+          "passed": 5
+        }
+      }
+    }
+  },
+  "ollama": {
+    "baseline": {
+      "total_cases": 50,
+      "passed": 42,
+      "failed": 8,
+      "overall_accuracy_pct": 84.0,
+      "semantic_accuracy_pct": 87.5,
+      "governance_accuracy_pct": 100.0,
+      "unsupported_accuracy_pct": 40.0,
+      "rule_precision_pct": 94.67,
+      "rule_recall_pct": 98.61,
+      "mean_successful_planning_seconds": 5.142,
+      "median_successful_planning_seconds": 4.772,
+      "reported_total_tokens": 43362,
+      "cases_with_token_telemetry": 43,
+      "provider_or_validation_errors": 0,
+      "status_counts": {
+        "PLANNED": 43,
+        "REJECTED": 7
+      },
+      "categories": {
+        "cross_dataset": {
+          "total": 8,
+          "passed": 7
+        },
+        "governance": {
+          "total": 5,
+          "passed": 5
+        },
+        "individual": {
+          "total": 10,
+          "passed": 9
+        },
+        "multi_rule": {
+          "total": 8,
+          "passed": 7
+        },
+        "paraphrase": {
+          "total": 10,
+          "passed": 10
+        },
+        "redundancy": {
+          "total": 4,
+          "passed": 2
+        },
+        "unsupported": {
+          "total": 5,
+          "passed": 2
+        }
+      }
+    },
+    "v2_final": {
+      "total_cases": 50,
+      "passed": 45,
+      "failed": 5,
+      "overall_accuracy_pct": 90.0,
+      "semantic_accuracy_pct": 87.5,
+      "governance_accuracy_pct": 100.0,
+      "unsupported_accuracy_pct": 100.0,
+      "rule_precision_pct": 97.18,
+      "rule_recall_pct": 95.83,
+      "mean_successful_planning_seconds": 7.204,
+      "median_successful_planning_seconds": 6.796,
+      "reported_total_tokens": 54032,
+      "cases_with_token_telemetry": 38,
+      "provider_or_validation_errors": 0,
+      "status_counts": {
+        "PLANNED": 38,
+        "REJECTED": 12
+      },
+      "categories": {
+        "cross_dataset": {
+          "total": 8,
+          "passed": 7
+        },
+        "governance": {
+          "total": 5,
+          "passed": 5
+        },
+        "individual": {
+          "total": 10,
+          "passed": 10
+        },
+        "multi_rule": {
+          "total": 8,
+          "passed": 7
+        },
+        "paraphrase": {
+          "total": 10,
+          "passed": 8
+        },
+        "redundancy": {
+          "total": 4,
+          "passed": 3
+        },
+        "unsupported": {
+          "total": 5,
+          "passed": 5
+        }
+      }
+    }
+  }
+}

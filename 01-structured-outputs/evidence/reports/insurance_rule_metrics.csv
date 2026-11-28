@@ -1,0 +1,11 @@
+table,rule,expected_failed_records,actual_failed_records,pass_rate_pct,result
+customers,customer_id_completeness,100,100,99.0,PASS
+customers,customer_email_validity,200,200,98.0,PASS
+policies,policy_id_uniqueness,200,200,99.2,PASS
+policies,policy_date_validity,125,125,99.5,PASS
+policies,policy_customer_integrity,50,50,99.8,PASS
+claims,claim_amount_validity,500,500,99.0,PASS
+claims,claim_status_validity,125,125,99.75,PASS
+claims,claim_policy_integrity,200,200,99.6,PASS
+payments,payment_amount_validity,500,500,99.5,PASS
+payments,payment_claim_integrity,200,200,99.8,PASS

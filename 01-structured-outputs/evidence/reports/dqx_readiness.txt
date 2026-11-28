@@ -1,0 +1,74 @@
+===== DATASET VALIDATION =====
+customers           10,000 PASS
+policies            25,000 PASS
+claims              50,000 PASS
+payments           100,000 PASS
+Total records: 185,000
+
+===== DEFECT MANIFEST =====
+claims       INVALID_STATUS               125
+claims       NEGATIVE_AMOUNT              500
+claims       ORPHAN_POLICY                200
+customers    INVALID_EMAIL                200
+customers    NULL_ID                      100
+payments     NEGATIVE_AMOUNT              500
+payments     ORPHAN_CLAIM                 200
+policies     DUPLICATE_ID                 100
+policies     INVALID_DATE_RANGE           125
+policies     ORPHAN_CUSTOMER               50
+Total injected defects: 2100
+Distinct affected rows: 1600
+
+===== DQX ENGINE CONSTRUCTOR =====
+(workspace_client: databricks.sdk.WorkspaceClient, spark: pyspark.sql.session.SparkSession | None = None, engine: databricks.labs.dqx.engine.DQEngineCore | None = None, extra_params: databricks.labs.dqx.config.ExtraParams | None = None, checks_handler_factory: databricks.labs.dqx.checks_storage.BaseChecksStorageHandlerFactory | None = None, config_serializer: databricks.labs.dqx.config_serializer.ConfigSerializer | None = None, observer: databricks.labs.dqx.metrics_observer.DQMetricsObserver | None = None, actions: list[databricks.labs.dqx.actions.dq_action.DQAction | dict[str, object]] | None = None, action_evaluator_factory: collections.abc.Callable[[list[databricks.labs.dqx.actions.dq_action.DQAction]], databricks.labs.dqx.actions.evaluator.ActionEvaluator] | None = None, action_events_config: databricks.labs.dqx.config.ActionEventsConfig | databricks.labs.dqx.config.LakebaseActionsStorageConfig | None = None)
+
+===== DQX EXECUTION METHODS =====
+apply_checks (self, df: pyspark.sql.dataframe.DataFrame, checks: list[databricks.labs.dqx.rule.DQRule], ref_dfs: dict[str, pyspark.sql.dataframe.DataFrame] | None = None) -> pyspark.sql.dataframe.DataFrame | tuple[pyspark.sql.dataframe.DataFrame, pyspark.sql.observation.Observation]
+apply_checks_and_save_in_table (self, input_config: databricks.labs.dqx.config.InputConfig, output_config: databricks.labs.dqx.config.OutputConfig | None = None, checks: list[databricks.labs.dqx.rule.DQRule] | None = None, quarantine_config: databricks.labs.dqx.config.OutputConfig | None = None, metrics_config: databricks.labs.dqx.config.OutputConfig | None = None, ref_dfs: dict[str, pyspark.sql.dataframe.DataFrame] | None = None, checks_location: str | None = None, run_config_name: str = 'default') -> None
+apply_checks_and_save_in_tables (self, run_configs: list[databricks.labs.dqx.config.RunConfig], max_parallelism: int | None = 8) -> None
+apply_checks_and_save_in_tables_for_patterns (self, patterns: list[str], checks_location: str, exclude_patterns: list[str] | None = None, exclude_matched: bool = False, run_config_template: databricks.labs.dqx.config.RunConfig = RunConfig(name='default', input_config=None, output_config=None, quarantine_config=None, metrics_config=None, profiler_config=ProfilerConfig(summary_stats_file='profile_summary_stats.yml', sample_fraction=0.3, sample_seed=None, sample_by_column=None, sample_by_values_limit=1000, limit=1000, filter=None, criticality='error', llm_primary_key_detection=False, max_null_ratio=None, max_empty_ratio=None, outliers_ratio=None), checks_user_requirements=None, checks_location='checks.yml', warehouse_id=None, reference_tables={}, custom_check_functions={}, anomaly_config=None, lakebase_instance_name=None, lakebase_client_id=None, lakebase_port=None, actions_location=None, action_events_location=None), max_parallelism: int | None = 8, output_table_suffix: str = '_dq_output', quarantine_table_suffix: str = '_dq_quarantine') -> None
+apply_checks_and_split (self, df: pyspark.sql.dataframe.DataFrame, checks: list[databricks.labs.dqx.rule.DQRule], ref_dfs: dict[str, pyspark.sql.dataframe.DataFrame] | None = None) -> tuple[pyspark.sql.dataframe.DataFrame, pyspark.sql.dataframe.DataFrame] | tuple[pyspark.sql.dataframe.DataFrame, pyspark.sql.dataframe.DataFrame, pyspark.sql.observation.Observation]
+apply_checks_by_metadata (self, df: pyspark.sql.dataframe.DataFrame, checks: list[dict], custom_check_functions: dict[str, collections.abc.Callable] | None = None, ref_dfs: dict[str, pyspark.sql.dataframe.DataFrame] | None = None) -> pyspark.sql.dataframe.DataFrame | tuple[pyspark.sql.dataframe.DataFrame, pyspark.sql.observation.Observation]
+apply_checks_by_metadata_and_save_in_table (self, input_config: databricks.labs.dqx.config.InputConfig, output_config: databricks.labs.dqx.config.OutputConfig | None = None, checks: list[dict] | None = None, quarantine_config: databricks.labs.dqx.config.OutputConfig | None = None, metrics_config: databricks.labs.dqx.config.OutputConfig | None = None, custom_check_functions: dict[str, collections.abc.Callable] | None = None, ref_dfs: dict[str, pyspark.sql.dataframe.DataFrame] | None = None, checks_location: str | None = None, run_config_name: str = 'default') -> None
+apply_checks_by_metadata_and_split (self, df: pyspark.sql.dataframe.DataFrame, checks: list[dict], custom_check_functions: dict[str, collections.abc.Callable] | None = None, ref_dfs: dict[str, pyspark.sql.dataframe.DataFrame] | None = None) -> tuple[pyspark.sql.dataframe.DataFrame, pyspark.sql.dataframe.DataFrame] | tuple[pyspark.sql.dataframe.DataFrame, pyspark.sql.dataframe.DataFrame, pyspark.sql.observation.Observation]
+compute_summary_metrics (self, checked_df: pyspark.sql.dataframe.DataFrame, checks: list[dict] | None = None, custom_check_functions: dict[str, collections.abc.Callable] | None = None, input_config: databricks.labs.dqx.config.InputConfig | None = None, output_config: databricks.labs.dqx.config.OutputConfig | None = None, quarantine_config: databricks.labs.dqx.config.OutputConfig | None = None, checks_location: str | None = None, run_config_name: str = 'default') -> pyspark.sql.dataframe.DataFrame
+evaluate_actions (self, observed_metrics: dict[str, object], *, input_location: str | None = None, output_location: str | None = None, quarantine_location: str | None = None, checks_location: str | None = None, rule_set_fingerprint: str | None = None) -> list[databricks.labs.dqx.actions.base.ActionResult]
+get_invalid (self, df: pyspark.sql.dataframe.DataFrame) -> pyspark.sql.dataframe.DataFrame
+get_streaming_metrics_listener (self, metrics_config: databricks.labs.dqx.config.OutputConfig | None = None, input_config: databricks.labs.dqx.config.InputConfig | None = None, output_config: databricks.labs.dqx.config.OutputConfig | None = None, quarantine_config: databricks.labs.dqx.config.OutputConfig | None = None, checks_location: str | None = None, rule_set_fingerprint: str | None = None, target_query_id: str | None = None) -> databricks.labs.dqx.metrics_listener.StreamingMetricsListener
+get_valid (self, df: pyspark.sql.dataframe.DataFrame) -> pyspark.sql.dataframe.DataFrame
+load_checks (self, config: databricks.labs.dqx.config.BaseChecksStorageConfig, variables: dict[str, str | int | float | bool | decimal.Decimal | datetime.date | datetime.datetime | datetime.time] | None = None, semantic_validation_mode: str | None = 'warn') -> list[dict]
+save_checks (self, checks: list[dict], config: databricks.labs.dqx.config.BaseChecksStorageConfig, variables: dict[str, str | int | float | bool | decimal.Decimal | datetime.date | datetime.datetime | datetime.time] | None = None, semantic_validation_mode: str | None = 'warn') -> None
+save_results_in_table (self, output_df: pyspark.sql.dataframe.DataFrame | None = None, quarantine_df: pyspark.sql.dataframe.DataFrame | None = None, observation: pyspark.sql.observation.Observation | None = None, output_config: databricks.labs.dqx.config.OutputConfig | None = None, quarantine_config: databricks.labs.dqx.config.OutputConfig | None = None, metrics_config: databricks.labs.dqx.config.OutputConfig | None = None, run_config_name: str | None = 'default', product_name: str = 'dqx', assume_user: bool = True, install_folder: str | None = None, rule_set_fingerprint: str | None = None)
+save_summary_metrics (self, observed_metrics: dict[str, typing.Any], metrics_config: databricks.labs.dqx.config.OutputConfig, input_config: databricks.labs.dqx.config.InputConfig | None = None, output_config: databricks.labs.dqx.config.OutputConfig | None = None, quarantine_config: databricks.labs.dqx.config.OutputConfig | None = None, checks_location: str | None = None, rule_set_fingerprint: str | None = None) -> None
+validate_checks (checks: list[dict], custom_check_functions: dict[str, collections.abc.Callable] | None = None, validate_custom_check_functions: bool = True, semantic_validation_mode: str | None = 'warn') -> databricks.labs.dqx.checks_validator.ChecksValidationStatus
+
+===== DQX CHECK SIGNATURES =====
+
+is_not_null
+(column: str | pyspark.sql.column.Column) -> pyspark.sql.column.Column
+
+is_unique
+(columns: list[str | pyspark.sql.column.Column], nulls_distinct: bool = True, row_filter: str | None = None) -> tuple[pyspark.sql.column.Column, collections.abc.Callable]
+
+is_valid_email
+(column: str | pyspark.sql.column.Column) -> pyspark.sql.column.Column
+
+is_not_less_than
+(column: str | pyspark.sql.column.Column, limit: int | float | decimal.Decimal | datetime.date | datetime.datetime | str | pyspark.sql.column.Column | None = None) -> pyspark.sql.column.Column
+
+is_in_list
+(column: str | pyspark.sql.column.Column, allowed: list, case_sensitive: bool = True) -> pyspark.sql.column.Column
+
+foreign_key
+(columns: list[str | pyspark.sql.column.Column], ref_columns: list[str | pyspark.sql.column.Column], ref_df_name: str | None = None, ref_table: str | None = None, negate: bool = False, row_filter: str | None = None, null_safe: bool = False) -> tuple[pyspark.sql.column.Column, collections.abc.Callable]
+
+sql_expression
+(expression: str, msg: str | None = None, name: str | None = None, negate: bool = False, columns: list[str | pyspark.sql.column.Column] | None = None) -> pyspark.sql.column.Column
+
+aggr_matches_dataset
+(column: str | pyspark.sql.column.Column, ref_table: str | None = None, ref_df_name: str | None = None, ref_column: str | pyspark.sql.column.Column | None = None, aggr_type: str = 'count', aggr_params: dict[str, typing.Any] | None = None, group_by: list[str | pyspark.sql.column.Column] | None = None, ref_group_by: list[str | pyspark.sql.column.Column] | None = None, row_filter: str | None = None, ref_row_filter: str | None = None, abs_tolerance: float | None = None, rel_tolerance: float | None = None) -> tuple[pyspark.sql.column.Column, collections.abc.Callable]
+
+compare_datasets
+(columns: list[str | pyspark.sql.column.Column], ref_columns: list[str | pyspark.sql.column.Column], ref_df_name: str | None = None, ref_table: str | None = None, check_missing_records: bool | None = False, exclude_columns: list[str | pyspark.sql.column.Column] | None = None, null_safe_row_matching: bool | None = True, null_safe_column_value_matching: bool | None = True, row_filter: str | None = None, abs_tolerance: float | None = None, rel_tolerance: float | None = None) -> tuple[pyspark.sql.column.Column, collections.abc.Callable]
+
+===== VALIDATION COMPLETE =====

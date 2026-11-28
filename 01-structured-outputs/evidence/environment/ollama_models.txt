@@ -1,0 +1,5 @@
+NAME                       ID              SIZE      MODIFIED     
+llama3.2:3b                a80c4f17acd5    2.0 GB    5 hours ago     
+nomic-embed-text:latest    0a109f422b47    274 MB    5 hours ago     
+qwen2.5:3b                 357c53fb659c    1.9 GB    37 hours ago    
+qwen2.5-coder:3b           f72c60cabf62    1.9 GB    13 days ago     

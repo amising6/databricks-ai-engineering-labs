@@ -1,0 +1,47 @@
+[
+  {
+    "model": "databricks-meta-llama-3-1-8b-instruct",
+    "status": "SUCCESS",
+    "response": "The data quality check that identifies missing customer IDs is a \"Null or Blank Value\" check.",
+    "latency_seconds": 2.136,
+    "usage": {
+      "input_tokens": 25,
+      "output_tokens": 20,
+      "total_tokens": 45,
+      "input_token_details": {
+        "audio": 0,
+        "cache_read": 0
+      }
+    }
+  },
+  {
+    "model": "databricks-gpt-oss-20b",
+    "status": "SUCCESS",
+    "response": "A null\u2011value or missing\u2011data check identifies missing customer IDs.",
+    "latency_seconds": 1.622,
+    "usage": {
+      "input_tokens": 116,
+      "output_tokens": 129,
+      "total_tokens": 245,
+      "input_token_details": {
+        "audio": 0,
+        "cache_read": 0
+      }
+    }
+  },
+  {
+    "model": "databricks-qwen3-next-80b-a3b-instruct",
+    "status": "SUCCESS",
+    "response": "A completeness check identifies missing customer IDs.",
+    "latency_seconds": 1.299,
+    "usage": {
+      "input_tokens": 23,
+      "output_tokens": 9,
+      "total_tokens": 32,
+      "input_token_details": {
+        "audio": 0,
+        "cache_read": 0
+      }
+    }
+  }
+]

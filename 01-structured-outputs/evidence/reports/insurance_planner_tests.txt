@@ -1,0 +1,14 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0 -- /home/user/personal-learning/databricks-ai-engineering-labs/.venv-databricks/bin/python
+cachedir: .pytest_cache
+rootdir: /home/user/personal-learning/databricks-ai-engineering-labs/01-structured-outputs
+plugins: langsmith-0.16.2, anyio-4.16.0
+collecting ... collected 5 items
+
+insurance_lab/test_insurance_planner.py::test_valid_plan_requires_approval PASSED [ 20%]
+insurance_lab/test_insurance_planner.py::test_unapproved_rule_rejected PASSED [ 40%]
+insurance_lab/test_insurance_planner.py::test_prohibited_request_never_calls_llm PASSED [ 60%]
+insurance_lab/test_insurance_planner.py::test_unsupported_provider PASSED [ 80%]
+insurance_lab/test_insurance_planner.py::test_parse_fenced_json PASSED   [100%]
+
+============================== 5 passed in 0.04s ===============================

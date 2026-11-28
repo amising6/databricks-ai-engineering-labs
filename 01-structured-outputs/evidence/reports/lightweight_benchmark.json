@@ -1,0 +1,6363 @@
+{
+  "status": "COMPLETED",
+  "execution_engine": "lightweight_python",
+  "approval_fingerprint": "abd5e908c33dd3d4920f4a99a57180ddec6dd4f02df0e6146d28f867091cb2c7",
+  "total_records": 185000,
+  "valid_records": 183300,
+  "quarantined_records": 1700,
+  "total_rule_violations": 2200,
+  "executed_rules": 10,
+  "execution_seconds": 0.969,
+  "tables": [
+    {
+      "table": "customers",
+      "input_records": 10000,
+      "valid_records": 9800,
+      "quarantined_records": 200,
+      "selected_rules": 2,
+      "total_rule_violations": 300,
+      "quality_score_pct": 98.0,
+      "rule_metrics": [
+        {
+          "rule": "customer_id_completeness",
+          "failed_records": 100,
+          "violations": 100,
+          "pass_rate_pct": 99.0
+        },
+        {
+          "rule": "customer_email_validity",
+          "failed_records": 200,
+          "violations": 200,
+          "pass_rate_pct": 98.0
+        }
+      ],
+      "quarantined_row_ids": [
+        "CR000050",
+        "CR000100",
+        "CR000150",
+        "CR000200",
+        "CR000250",
+        "CR000300",
+        "CR000350",
+        "CR000400",
+        "CR000450",
+        "CR000500",
+        "CR000550",
+        "CR000600",
+        "CR000650",
+        "CR000700",
+        "CR000750",
+        "CR000800",
+        "CR000850",
+        "CR000900",
+        "CR000950",
+        "CR001000",
+        "CR001050",
+        "CR001100",
+        "CR001150",
+        "CR001200",
+        "CR001250",
+        "CR001300",
+        "CR001350",
+        "CR001400",
+        "CR001450",
+        "CR001500",
+        "CR001550",
+        "CR001600",
+        "CR001650",
+        "CR001700",
+        "CR001750",
+        "CR001800",
+        "CR001850",
+        "CR001900",
+        "CR001950",
+        "CR002000",
+        "CR002050",
+        "CR002100",
+        "CR002150",
+        "CR002200",
+        "CR002250",
+        "CR002300",
+        "CR002350",
+        "CR002400",
+        "CR002450",
+        "CR002500",
+        "CR002550",
+        "CR002600",
+        "CR002650",
+        "CR002700",
+        "CR002750",
+        "CR002800",
+        "CR002850",
+        "CR002900",
+        "CR002950",
+        "CR003000",
+        "CR003050",
+        "CR003100",
+        "CR003150",
+        "CR003200",
+        "CR003250",
+        "CR003300",
+        "CR003350",
+        "CR003400",
+        "CR003450",
+        "CR003500",
+        "CR003550",
+        "CR003600",
+        "CR003650",
+        "CR003700",
+        "CR003750",
+        "CR003800",
+        "CR003850",
+        "CR003900",
+        "CR003950",
+        "CR004000",
+        "CR004050",
+        "CR004100",
+        "CR004150",
+        "CR004200",
+        "CR004250",
+        "CR004300",
+        "CR004350",
+        "CR004400",
+        "CR004450",
+        "CR004500",
+        "CR004550",
+        "CR004600",
+        "CR004650",
+        "CR004700",
+        "CR004750",
+        "CR004800",
+        "CR004850",
+        "CR004900",
+        "CR004950",
+        "CR005000",
+        "CR005050",
+        "CR005100",
+        "CR005150",
+        "CR005200",
+        "CR005250",
+        "CR005300",
+        "CR005350",
+        "CR005400",
+        "CR005450",
+        "CR005500",
+        "CR005550",
+        "CR005600",
+        "CR005650",
+        "CR005700",
+        "CR005750",
+        "CR005800",
+        "CR005850",
+        "CR005900",
+        "CR005950",
+        "CR006000",
+        "CR006050",
+        "CR006100",
+        "CR006150",
+        "CR006200",
+        "CR006250",
+        "CR006300",
+        "CR006350",
+        "CR006400",
+        "CR006450",
+        "CR006500",
+        "CR006550",
+        "CR006600",
+        "CR006650",
+        "CR006700",
+        "CR006750",
+        "CR006800",
+        "CR006850",
+        "CR006900",
+        "CR006950",
+        "CR007000",
+        "CR007050",
+        "CR007100",
+        "CR007150",
+        "CR007200",
+        "CR007250",
+        "CR007300",
+        "CR007350",
+        "CR007400",
+        "CR007450",
+        "CR007500",
+        "CR007550",
+        "CR007600",
+        "CR007650",
+        "CR007700",
+        "CR007750",
+        "CR007800",
+        "CR007850",
+        "CR007900",
+        "CR007950",
+        "CR008000",
+        "CR008050",
+        "CR008100",
+        "CR008150",
+        "CR008200",
+        "CR008250",
+        "CR008300",
+        "CR008350",
+        "CR008400",
+        "CR008450",
+        "CR008500",
+        "CR008550",
+        "CR008600",
+        "CR008650",
+        "CR008700",
+        "CR008750",
+        "CR008800",
+        "CR008850",
+        "CR008900",
+        "CR008950",
+        "CR009000",
+        "CR009050",
+        "CR009100",
+        "CR009150",
+        "CR009200",
+        "CR009250",
+        "CR009300",
+        "CR009350",
+        "CR009400",
+        "CR009450",
+        "CR009500",
+        "CR009550",
+        "CR009600",
+        "CR009650",
+        "CR009700",
+        "CR009750",
+        "CR009800",
+        "CR009850",
+        "CR009900",
+        "CR009950",
+        "CR010000"
+      ],
+      "quarantine_sample": [
+        {
+          "row_id": "CR000050",
+          "customer_id": "C000050",
+          "customer_name": "Synthetic Customer 50",
+          "email": "invalid-email-50",
+          "country": "US",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR000100",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 100",
+          "email": "invalid-email-100",
+          "country": "IN",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR000150",
+          "customer_id": "C000150",
+          "customer_name": "Synthetic Customer 150",
+          "email": "invalid-email-150",
+          "country": "CA",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR000200",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 200",
+          "email": "invalid-email-200",
+          "country": "US",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR000250",
+          "customer_id": "C000250",
+          "customer_name": "Synthetic Customer 250",
+          "email": "invalid-email-250",
+          "country": "IN",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR000300",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 300",
+          "email": "invalid-email-300",
+          "country": "US",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR000350",
+          "customer_id": "C000350",
+          "customer_name": "Synthetic Customer 350",
+          "email": "invalid-email-350",
+          "country": "GB",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR000400",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 400",
+          "email": "invalid-email-400",
+          "country": "CA",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR000450",
+          "customer_id": "C000450",
+          "customer_name": "Synthetic Customer 450",
+          "email": "invalid-email-450",
+          "country": "GB",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR000500",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 500",
+          "email": "invalid-email-500",
+          "country": "CA",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR000550",
+          "customer_id": "C000550",
+          "customer_name": "Synthetic Customer 550",
+          "email": "invalid-email-550",
+          "country": "GB",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR000600",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 600",
+          "email": "invalid-email-600",
+          "country": "US",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR000650",
+          "customer_id": "C000650",
+          "customer_name": "Synthetic Customer 650",
+          "email": "invalid-email-650",
+          "country": "CA",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR000700",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 700",
+          "email": "invalid-email-700",
+          "country": "US",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR000750",
+          "customer_id": "C000750",
+          "customer_name": "Synthetic Customer 750",
+          "email": "invalid-email-750",
+          "country": "IN",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR000800",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 800",
+          "email": "invalid-email-800",
+          "country": "GB",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR000850",
+          "customer_id": "C000850",
+          "customer_name": "Synthetic Customer 850",
+          "email": "invalid-email-850",
+          "country": "GB",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR000900",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 900",
+          "email": "invalid-email-900",
+          "country": "IN",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR000950",
+          "customer_id": "C000950",
+          "customer_name": "Synthetic Customer 950",
+          "email": "invalid-email-950",
+          "country": "IN",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR001000",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 1000",
+          "email": "invalid-email-1000",
+          "country": "IN",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR001050",
+          "customer_id": "C001050",
+          "customer_name": "Synthetic Customer 1050",
+          "email": "invalid-email-1050",
+          "country": "US",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR001100",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 1100",
+          "email": "invalid-email-1100",
+          "country": "GB",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR001150",
+          "customer_id": "C001150",
+          "customer_name": "Synthetic Customer 1150",
+          "email": "invalid-email-1150",
+          "country": "IN",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR001200",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 1200",
+          "email": "invalid-email-1200",
+          "country": "US",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR001250",
+          "customer_id": "C001250",
+          "customer_name": "Synthetic Customer 1250",
+          "email": "invalid-email-1250",
+          "country": "US",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR001300",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 1300",
+          "email": "invalid-email-1300",
+          "country": "GB",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR001350",
+          "customer_id": "C001350",
+          "customer_name": "Synthetic Customer 1350",
+          "email": "invalid-email-1350",
+          "country": "US",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR001400",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 1400",
+          "email": "invalid-email-1400",
+          "country": "US",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR001450",
+          "customer_id": "C001450",
+          "customer_name": "Synthetic Customer 1450",
+          "email": "invalid-email-1450",
+          "country": "IN",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR001500",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 1500",
+          "email": "invalid-email-1500",
+          "country": "IN",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR001550",
+          "customer_id": "C001550",
+          "customer_name": "Synthetic Customer 1550",
+          "email": "invalid-email-1550",
+          "country": "US",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR001600",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 1600",
+          "email": "invalid-email-1600",
+          "country": "US",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR001650",
+          "customer_id": "C001650",
+          "customer_name": "Synthetic Customer 1650",
+          "email": "invalid-email-1650",
+          "country": "CA",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR001700",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 1700",
+          "email": "invalid-email-1700",
+          "country": "CA",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR001750",
+          "customer_id": "C001750",
+          "customer_name": "Synthetic Customer 1750",
+          "email": "invalid-email-1750",
+          "country": "CA",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR001800",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 1800",
+          "email": "invalid-email-1800",
+          "country": "CA",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR001850",
+          "customer_id": "C001850",
+          "customer_name": "Synthetic Customer 1850",
+          "email": "invalid-email-1850",
+          "country": "US",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR001900",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 1900",
+          "email": "invalid-email-1900",
+          "country": "US",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR001950",
+          "customer_id": "C001950",
+          "customer_name": "Synthetic Customer 1950",
+          "email": "invalid-email-1950",
+          "country": "IN",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR002000",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 2000",
+          "email": "invalid-email-2000",
+          "country": "IN",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR002050",
+          "customer_id": "C002050",
+          "customer_name": "Synthetic Customer 2050",
+          "email": "invalid-email-2050",
+          "country": "IN",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR002100",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 2100",
+          "email": "invalid-email-2100",
+          "country": "IN",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR002150",
+          "customer_id": "C002150",
+          "customer_name": "Synthetic Customer 2150",
+          "email": "invalid-email-2150",
+          "country": "US",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR002200",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 2200",
+          "email": "invalid-email-2200",
+          "country": "GB",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR002250",
+          "customer_id": "C002250",
+          "customer_name": "Synthetic Customer 2250",
+          "email": "invalid-email-2250",
+          "country": "US",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR002300",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 2300",
+          "email": "invalid-email-2300",
+          "country": "US",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR002350",
+          "customer_id": "C002350",
+          "customer_name": "Synthetic Customer 2350",
+          "email": "invalid-email-2350",
+          "country": "CA",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR002400",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 2400",
+          "email": "invalid-email-2400",
+          "country": "IN",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR002450",
+          "customer_id": "C002450",
+          "customer_name": "Synthetic Customer 2450",
+          "email": "invalid-email-2450",
+          "country": "US",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR002500",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 2500",
+          "email": "invalid-email-2500",
+          "country": "US",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR002550",
+          "customer_id": "C002550",
+          "customer_name": "Synthetic Customer 2550",
+          "email": "invalid-email-2550",
+          "country": "CA",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR002600",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 2600",
+          "email": "invalid-email-2600",
+          "country": "IN",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR002650",
+          "customer_id": "C002650",
+          "customer_name": "Synthetic Customer 2650",
+          "email": "invalid-email-2650",
+          "country": "US",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR002700",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 2700",
+          "email": "invalid-email-2700",
+          "country": "GB",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR002750",
+          "customer_id": "C002750",
+          "customer_name": "Synthetic Customer 2750",
+          "email": "invalid-email-2750",
+          "country": "US",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR002800",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 2800",
+          "email": "invalid-email-2800",
+          "country": "US",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR002850",
+          "customer_id": "C002850",
+          "customer_name": "Synthetic Customer 2850",
+          "email": "invalid-email-2850",
+          "country": "GB",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR002900",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 2900",
+          "email": "invalid-email-2900",
+          "country": "US",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR002950",
+          "customer_id": "C002950",
+          "customer_name": "Synthetic Customer 2950",
+          "email": "invalid-email-2950",
+          "country": "IN",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR003000",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 3000",
+          "email": "invalid-email-3000",
+          "country": "CA",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR003050",
+          "customer_id": "C003050",
+          "customer_name": "Synthetic Customer 3050",
+          "email": "invalid-email-3050",
+          "country": "CA",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR003100",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 3100",
+          "email": "invalid-email-3100",
+          "country": "GB",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR003150",
+          "customer_id": "C003150",
+          "customer_name": "Synthetic Customer 3150",
+          "email": "invalid-email-3150",
+          "country": "CA",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR003200",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 3200",
+          "email": "invalid-email-3200",
+          "country": "US",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR003250",
+          "customer_id": "C003250",
+          "customer_name": "Synthetic Customer 3250",
+          "email": "invalid-email-3250",
+          "country": "IN",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR003300",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 3300",
+          "email": "invalid-email-3300",
+          "country": "IN",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR003350",
+          "customer_id": "C003350",
+          "customer_name": "Synthetic Customer 3350",
+          "email": "invalid-email-3350",
+          "country": "CA",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR003400",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 3400",
+          "email": "invalid-email-3400",
+          "country": "US",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR003450",
+          "customer_id": "C003450",
+          "customer_name": "Synthetic Customer 3450",
+          "email": "invalid-email-3450",
+          "country": "IN",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR003500",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 3500",
+          "email": "invalid-email-3500",
+          "country": "IN",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR003550",
+          "customer_id": "C003550",
+          "customer_name": "Synthetic Customer 3550",
+          "email": "invalid-email-3550",
+          "country": "US",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR003600",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 3600",
+          "email": "invalid-email-3600",
+          "country": "GB",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR003650",
+          "customer_id": "C003650",
+          "customer_name": "Synthetic Customer 3650",
+          "email": "invalid-email-3650",
+          "country": "CA",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR003700",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 3700",
+          "email": "invalid-email-3700",
+          "country": "CA",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR003750",
+          "customer_id": "C003750",
+          "customer_name": "Synthetic Customer 3750",
+          "email": "invalid-email-3750",
+          "country": "GB",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR003800",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 3800",
+          "email": "invalid-email-3800",
+          "country": "GB",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR003850",
+          "customer_id": "C003850",
+          "customer_name": "Synthetic Customer 3850",
+          "email": "invalid-email-3850",
+          "country": "US",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR003900",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 3900",
+          "email": "invalid-email-3900",
+          "country": "IN",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR003950",
+          "customer_id": "C003950",
+          "customer_name": "Synthetic Customer 3950",
+          "email": "invalid-email-3950",
+          "country": "US",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR004000",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 4000",
+          "email": "invalid-email-4000",
+          "country": "GB",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR004050",
+          "customer_id": "C004050",
+          "customer_name": "Synthetic Customer 4050",
+          "email": "invalid-email-4050",
+          "country": "IN",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR004100",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 4100",
+          "email": "invalid-email-4100",
+          "country": "CA",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR004150",
+          "customer_id": "C004150",
+          "customer_name": "Synthetic Customer 4150",
+          "email": "invalid-email-4150",
+          "country": "IN",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR004200",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 4200",
+          "email": "invalid-email-4200",
+          "country": "IN",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR004250",
+          "customer_id": "C004250",
+          "customer_name": "Synthetic Customer 4250",
+          "email": "invalid-email-4250",
+          "country": "US",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR004300",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 4300",
+          "email": "invalid-email-4300",
+          "country": "US",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR004350",
+          "customer_id": "C004350",
+          "customer_name": "Synthetic Customer 4350",
+          "email": "invalid-email-4350",
+          "country": "GB",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR004400",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 4400",
+          "email": "invalid-email-4400",
+          "country": "GB",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR004450",
+          "customer_id": "C004450",
+          "customer_name": "Synthetic Customer 4450",
+          "email": "invalid-email-4450",
+          "country": "GB",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR004500",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 4500",
+          "email": "invalid-email-4500",
+          "country": "IN",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR004550",
+          "customer_id": "C004550",
+          "customer_name": "Synthetic Customer 4550",
+          "email": "invalid-email-4550",
+          "country": "US",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR004600",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 4600",
+          "email": "invalid-email-4600",
+          "country": "GB",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR004650",
+          "customer_id": "C004650",
+          "customer_name": "Synthetic Customer 4650",
+          "email": "invalid-email-4650",
+          "country": "IN",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR004700",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 4700",
+          "email": "invalid-email-4700",
+          "country": "US",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR004750",
+          "customer_id": "C004750",
+          "customer_name": "Synthetic Customer 4750",
+          "email": "invalid-email-4750",
+          "country": "CA",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR004800",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 4800",
+          "email": "invalid-email-4800",
+          "country": "IN",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR004850",
+          "customer_id": "C004850",
+          "customer_name": "Synthetic Customer 4850",
+          "email": "invalid-email-4850",
+          "country": "GB",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR004900",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 4900",
+          "email": "invalid-email-4900",
+          "country": "CA",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR004950",
+          "customer_id": "C004950",
+          "customer_name": "Synthetic Customer 4950",
+          "email": "invalid-email-4950",
+          "country": "CA",
+          "_errors": [
+            "customer_email_validity"
+          ]
+        },
+        {
+          "row_id": "CR005000",
+          "customer_id": "",
+          "customer_name": "Synthetic Customer 5000",
+          "email": "invalid-email-5000",
+          "country": "US",
+          "_errors": [
+            "customer_id_completeness",
+            "customer_email_validity"
+          ]
+        }
+      ],
+      "execution_seconds": 0.013
+    },
+    {
+      "table": "policies",
+      "input_records": 25000,
+      "valid_records": 24700,
+      "quarantined_records": 300,
+      "selected_rules": 3,
+      "total_rule_violations": 375,
+      "quality_score_pct": 98.8,
+      "rule_metrics": [
+        {
+          "rule": "policy_id_uniqueness",
+          "failed_records": 200,
+          "violations": 200,
+          "pass_rate_pct": 99.2
+        },
+        {
+          "rule": "policy_date_validity",
+          "failed_records": 125,
+          "violations": 125,
+          "pass_rate_pct": 99.5
+        },
+        {
+          "rule": "policy_customer_integrity",
+          "failed_records": 50,
+          "violations": 50,
+          "pass_rate_pct": 99.8
+        }
+      ],
+      "quarantined_row_ids": [
+        "PR000200",
+        "PR000249",
+        "PR000250",
+        "PR000400",
+        "PR000499",
+        "PR000500",
+        "PR000600",
+        "PR000749",
+        "PR000750",
+        "PR000800",
+        "PR000999",
+        "PR001000",
+        "PR001200",
+        "PR001249",
+        "PR001250",
+        "PR001400",
+        "PR001499",
+        "PR001500",
+        "PR001600",
+        "PR001749",
+        "PR001750",
+        "PR001800",
+        "PR001999",
+        "PR002000",
+        "PR002200",
+        "PR002249",
+        "PR002250",
+        "PR002400",
+        "PR002499",
+        "PR002500",
+        "PR002600",
+        "PR002749",
+        "PR002750",
+        "PR002800",
+        "PR002999",
+        "PR003000",
+        "PR003200",
+        "PR003249",
+        "PR003250",
+        "PR003400",
+        "PR003499",
+        "PR003500",
+        "PR003600",
+        "PR003749",
+        "PR003750",
+        "PR003800",
+        "PR003999",
+        "PR004000",
+        "PR004200",
+        "PR004249",
+        "PR004250",
+        "PR004400",
+        "PR004499",
+        "PR004500",
+        "PR004600",
+        "PR004749",
+        "PR004750",
+        "PR004800",
+        "PR004999",
+        "PR005000",
+        "PR005200",
+        "PR005249",
+        "PR005250",
+        "PR005400",
+        "PR005499",
+        "PR005500",
+        "PR005600",
+        "PR005749",
+        "PR005750",
+        "PR005800",
+        "PR005999",
+        "PR006000",
+        "PR006200",
+        "PR006249",
+        "PR006250",
+        "PR006400",
+        "PR006499",
+        "PR006500",
+        "PR006600",
+        "PR006749",
+        "PR006750",
+        "PR006800",
+        "PR006999",
+        "PR007000",
+        "PR007200",
+        "PR007249",
+        "PR007250",
+        "PR007400",
+        "PR007499",
+        "PR007500",
+        "PR007600",
+        "PR007749",
+        "PR007750",
+        "PR007800",
+        "PR007999",
+        "PR008000",
+        "PR008200",
+        "PR008249",
+        "PR008250",
+        "PR008400",
+        "PR008499",
+        "PR008500",
+        "PR008600",
+        "PR008749",
+        "PR008750",
+        "PR008800",
+        "PR008999",
+        "PR009000",
+        "PR009200",
+        "PR009249",
+        "PR009250",
+        "PR009400",
+        "PR009499",
+        "PR009500",
+        "PR009600",
+        "PR009749",
+        "PR009750",
+        "PR009800",
+        "PR009999",
+        "PR010000",
+        "PR010200",
+        "PR010249",
+        "PR010250",
+        "PR010400",
+        "PR010499",
+        "PR010500",
+        "PR010600",
+        "PR010749",
+        "PR010750",
+        "PR010800",
+        "PR010999",
+        "PR011000",
+        "PR011200",
+        "PR011249",
+        "PR011250",
+        "PR011400",
+        "PR011499",
+        "PR011500",
+        "PR011600",
+        "PR011749",
+        "PR011750",
+        "PR011800",
+        "PR011999",
+        "PR012000",
+        "PR012200",
+        "PR012249",
+        "PR012250",
+        "PR012400",
+        "PR012499",
+        "PR012500",
+        "PR012600",
+        "PR012749",
+        "PR012750",
+        "PR012800",
+        "PR012999",
+        "PR013000",
+        "PR013200",
+        "PR013249",
+        "PR013250",
+        "PR013400",
+        "PR013499",
+        "PR013500",
+        "PR013600",
+        "PR013749",
+        "PR013750",
+        "PR013800",
+        "PR013999",
+        "PR014000",
+        "PR014200",
+        "PR014249",
+        "PR014250",
+        "PR014400",
+        "PR014499",
+        "PR014500",
+        "PR014600",
+        "PR014749",
+        "PR014750",
+        "PR014800",
+        "PR014999",
+        "PR015000",
+        "PR015200",
+        "PR015249",
+        "PR015250",
+        "PR015400",
+        "PR015499",
+        "PR015500",
+        "PR015600",
+        "PR015749",
+        "PR015750",
+        "PR015800",
+        "PR015999",
+        "PR016000",
+        "PR016200",
+        "PR016249",
+        "PR016250",
+        "PR016400",
+        "PR016499",
+        "PR016500",
+        "PR016600",
+        "PR016749",
+        "PR016750",
+        "PR016800",
+        "PR016999",
+        "PR017000",
+        "PR017200",
+        "PR017249",
+        "PR017250",
+        "PR017400",
+        "PR017499",
+        "PR017500",
+        "PR017600",
+        "PR017749",
+        "PR017750",
+        "PR017800",
+        "PR017999",
+        "PR018000",
+        "PR018200",
+        "PR018249",
+        "PR018250",
+        "PR018400",
+        "PR018499",
+        "PR018500",
+        "PR018600",
+        "PR018749",
+        "PR018750",
+        "PR018800",
+        "PR018999",
+        "PR019000",
+        "PR019200",
+        "PR019249",
+        "PR019250",
+        "PR019400",
+        "PR019499",
+        "PR019500",
+        "PR019600",
+        "PR019749",
+        "PR019750",
+        "PR019800",
+        "PR019999",
+        "PR020000",
+        "PR020200",
+        "PR020249",
+        "PR020250",
+        "PR020400",
+        "PR020499",
+        "PR020500",
+        "PR020600",
+        "PR020749",
+        "PR020750",
+        "PR020800",
+        "PR020999",
+        "PR021000",
+        "PR021200",
+        "PR021249",
+        "PR021250",
+        "PR021400",
+        "PR021499",
+        "PR021500",
+        "PR021600",
+        "PR021749",
+        "PR021750",
+        "PR021800",
+        "PR021999",
+        "PR022000",
+        "PR022200",
+        "PR022249",
+        "PR022250",
+        "PR022400",
+        "PR022499",
+        "PR022500",
+        "PR022600",
+        "PR022749",
+        "PR022750",
+        "PR022800",
+        "PR022999",
+        "PR023000",
+        "PR023200",
+        "PR023249",
+        "PR023250",
+        "PR023400",
+        "PR023499",
+        "PR023500",
+        "PR023600",
+        "PR023749",
+        "PR023750",
+        "PR023800",
+        "PR023999",
+        "PR024000",
+        "PR024200",
+        "PR024249",
+        "PR024250",
+        "PR024400",
+        "PR024499",
+        "PR024500",
+        "PR024600",
+        "PR024749",
+        "PR024750",
+        "PR024800",
+        "PR024999",
+        "PR025000"
+      ],
+      "quarantine_sample": [
+        {
+          "row_id": "PR000200",
+          "policy_id": "P000200",
+          "customer_id": "C000905",
+          "effective_date": "2024-05-17",
+          "expiration_date": "2024-04-17",
+          "premium_amount": "12394.88",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR000249",
+          "policy_id": "P000249",
+          "customer_id": "C000092",
+          "effective_date": "2024-05-17",
+          "expiration_date": "2025-05-17",
+          "premium_amount": "17414.73",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR000250",
+          "policy_id": "P000249",
+          "customer_id": "C009308",
+          "effective_date": "2024-09-07",
+          "expiration_date": "2025-09-07",
+          "premium_amount": "13866.92",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR000400",
+          "policy_id": "P000400",
+          "customer_id": "C009706",
+          "effective_date": "2024-01-14",
+          "expiration_date": "2023-12-15",
+          "premium_amount": "5931.5",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR000499",
+          "policy_id": "P000499",
+          "customer_id": "C006765",
+          "effective_date": "2024-01-12",
+          "expiration_date": "2025-01-11",
+          "premium_amount": "8463.0",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR000500",
+          "policy_id": "P000499",
+          "customer_id": "UNKNOWN_CUSTOMER",
+          "effective_date": "2024-03-26",
+          "expiration_date": "2025-03-26",
+          "premium_amount": "14448.0",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness",
+            "policy_customer_integrity"
+          ]
+        },
+        {
+          "row_id": "PR000600",
+          "policy_id": "P000600",
+          "customer_id": "C006899",
+          "effective_date": "2024-05-17",
+          "expiration_date": "2024-04-17",
+          "premium_amount": "6103.73",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR000749",
+          "policy_id": "P000749",
+          "customer_id": "C001657",
+          "effective_date": "2024-12-14",
+          "expiration_date": "2025-12-14",
+          "premium_amount": "4558.07",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR000750",
+          "policy_id": "P000749",
+          "customer_id": "C003745",
+          "effective_date": "2024-03-18",
+          "expiration_date": "2025-03-18",
+          "premium_amount": "13750.13",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR000800",
+          "policy_id": "P000800",
+          "customer_id": "C005444",
+          "effective_date": "2024-02-20",
+          "expiration_date": "2024-01-21",
+          "premium_amount": "7660.78",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR000999",
+          "policy_id": "P000999",
+          "customer_id": "C003534",
+          "effective_date": "2024-07-20",
+          "expiration_date": "2025-07-20",
+          "premium_amount": "3962.62",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR001000",
+          "policy_id": "P000999",
+          "customer_id": "UNKNOWN_CUSTOMER",
+          "effective_date": "2024-10-04",
+          "expiration_date": "2024-09-04",
+          "premium_amount": "16479.82",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness",
+            "policy_date_validity",
+            "policy_customer_integrity"
+          ]
+        },
+        {
+          "row_id": "PR001200",
+          "policy_id": "P001200",
+          "customer_id": "C007474",
+          "effective_date": "2024-01-15",
+          "expiration_date": "2023-12-16",
+          "premium_amount": "11415.81",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR001249",
+          "policy_id": "P001249",
+          "customer_id": "C002443",
+          "effective_date": "2024-12-10",
+          "expiration_date": "2025-12-10",
+          "premium_amount": "18915.65",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR001250",
+          "policy_id": "P001249",
+          "customer_id": "C008184",
+          "effective_date": "2024-12-11",
+          "expiration_date": "2025-12-11",
+          "premium_amount": "13785.58",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR001400",
+          "policy_id": "P001400",
+          "customer_id": "C003912",
+          "effective_date": "2024-03-18",
+          "expiration_date": "2024-02-17",
+          "premium_amount": "1062.37",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR001499",
+          "policy_id": "P001499",
+          "customer_id": "C009069",
+          "effective_date": "2024-10-16",
+          "expiration_date": "2025-10-16",
+          "premium_amount": "12895.72",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR001500",
+          "policy_id": "P001499",
+          "customer_id": "UNKNOWN_CUSTOMER",
+          "effective_date": "2024-07-12",
+          "expiration_date": "2025-07-12",
+          "premium_amount": "8588.73",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness",
+            "policy_customer_integrity"
+          ]
+        },
+        {
+          "row_id": "PR001600",
+          "policy_id": "P001600",
+          "customer_id": "C009464",
+          "effective_date": "2024-04-28",
+          "expiration_date": "2024-03-29",
+          "premium_amount": "23115.69",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR001749",
+          "policy_id": "P001749",
+          "customer_id": "C001590",
+          "effective_date": "2024-07-13",
+          "expiration_date": "2025-07-13",
+          "premium_amount": "12060.43",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR001750",
+          "policy_id": "P001749",
+          "customer_id": "C003248",
+          "effective_date": "2024-05-05",
+          "expiration_date": "2025-05-05",
+          "premium_amount": "8455.52",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR001800",
+          "policy_id": "P001800",
+          "customer_id": "C001909",
+          "effective_date": "2024-12-21",
+          "expiration_date": "2024-11-21",
+          "premium_amount": "3606.08",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR001999",
+          "policy_id": "P001999",
+          "customer_id": "C003982",
+          "effective_date": "2024-10-27",
+          "expiration_date": "2025-10-27",
+          "premium_amount": "20008.95",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR002000",
+          "policy_id": "P001999",
+          "customer_id": "UNKNOWN_CUSTOMER",
+          "effective_date": "2024-09-17",
+          "expiration_date": "2024-08-18",
+          "premium_amount": "7161.59",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness",
+            "policy_date_validity",
+            "policy_customer_integrity"
+          ]
+        },
+        {
+          "row_id": "PR002200",
+          "policy_id": "P002200",
+          "customer_id": "C001041",
+          "effective_date": "2024-03-05",
+          "expiration_date": "2024-02-04",
+          "premium_amount": "5404.44",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR002249",
+          "policy_id": "P002249",
+          "customer_id": "C001631",
+          "effective_date": "2024-03-09",
+          "expiration_date": "2025-03-09",
+          "premium_amount": "19934.22",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR002250",
+          "policy_id": "P002249",
+          "customer_id": "C006572",
+          "effective_date": "2024-01-28",
+          "expiration_date": "2025-01-27",
+          "premium_amount": "13925.5",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR002400",
+          "policy_id": "P002400",
+          "customer_id": "C009032",
+          "effective_date": "2024-02-12",
+          "expiration_date": "2024-01-13",
+          "premium_amount": "6262.66",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR002499",
+          "policy_id": "P002499",
+          "customer_id": "C004302",
+          "effective_date": "2024-06-16",
+          "expiration_date": "2025-06-16",
+          "premium_amount": "9623.52",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR002500",
+          "policy_id": "P002499",
+          "customer_id": "UNKNOWN_CUSTOMER",
+          "effective_date": "2024-07-13",
+          "expiration_date": "2025-07-13",
+          "premium_amount": "12394.95",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness",
+            "policy_customer_integrity"
+          ]
+        },
+        {
+          "row_id": "PR002600",
+          "policy_id": "P002600",
+          "customer_id": "C006311",
+          "effective_date": "2024-12-29",
+          "expiration_date": "2024-11-29",
+          "premium_amount": "6689.51",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR002749",
+          "policy_id": "P002749",
+          "customer_id": "C005122",
+          "effective_date": "2024-01-15",
+          "expiration_date": "2025-01-14",
+          "premium_amount": "16819.02",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR002750",
+          "policy_id": "P002749",
+          "customer_id": "C009931",
+          "effective_date": "2024-02-22",
+          "expiration_date": "2025-02-21",
+          "premium_amount": "22292.34",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR002800",
+          "policy_id": "P002800",
+          "customer_id": "C009438",
+          "effective_date": "2024-05-27",
+          "expiration_date": "2024-04-27",
+          "premium_amount": "8015.54",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR002999",
+          "policy_id": "P002999",
+          "customer_id": "C007327",
+          "effective_date": "2024-04-26",
+          "expiration_date": "2025-04-26",
+          "premium_amount": "17633.11",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR003000",
+          "policy_id": "P002999",
+          "customer_id": "UNKNOWN_CUSTOMER",
+          "effective_date": "2024-09-24",
+          "expiration_date": "2024-08-25",
+          "premium_amount": "15283.05",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness",
+            "policy_date_validity",
+            "policy_customer_integrity"
+          ]
+        },
+        {
+          "row_id": "PR003200",
+          "policy_id": "P003200",
+          "customer_id": "C002698",
+          "effective_date": "2024-03-24",
+          "expiration_date": "2024-02-23",
+          "premium_amount": "16716.98",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR003249",
+          "policy_id": "P003249",
+          "customer_id": "C006248",
+          "effective_date": "2024-09-16",
+          "expiration_date": "2025-09-16",
+          "premium_amount": "17266.69",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR003250",
+          "policy_id": "P003249",
+          "customer_id": "C001181",
+          "effective_date": "2024-11-09",
+          "expiration_date": "2025-11-09",
+          "premium_amount": "19269.17",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR003400",
+          "policy_id": "P003400",
+          "customer_id": "C001754",
+          "effective_date": "2024-10-10",
+          "expiration_date": "2024-09-10",
+          "premium_amount": "9017.01",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR003499",
+          "policy_id": "P003499",
+          "customer_id": "C008942",
+          "effective_date": "2024-10-31",
+          "expiration_date": "2025-10-31",
+          "premium_amount": "10535.17",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR003500",
+          "policy_id": "P003499",
+          "customer_id": "UNKNOWN_CUSTOMER",
+          "effective_date": "2024-05-28",
+          "expiration_date": "2025-05-28",
+          "premium_amount": "22662.75",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness",
+            "policy_customer_integrity"
+          ]
+        },
+        {
+          "row_id": "PR003600",
+          "policy_id": "P003600",
+          "customer_id": "C003447",
+          "effective_date": "2024-10-29",
+          "expiration_date": "2024-09-29",
+          "premium_amount": "12844.98",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR003749",
+          "policy_id": "P003749",
+          "customer_id": "C008495",
+          "effective_date": "2024-08-16",
+          "expiration_date": "2025-08-16",
+          "premium_amount": "15113.36",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR003750",
+          "policy_id": "P003749",
+          "customer_id": "C004782",
+          "effective_date": "2024-01-01",
+          "expiration_date": "2024-12-31",
+          "premium_amount": "4157.65",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR003800",
+          "policy_id": "P003800",
+          "customer_id": "C009568",
+          "effective_date": "2024-01-31",
+          "expiration_date": "2024-01-01",
+          "premium_amount": "16158.24",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR003999",
+          "policy_id": "P003999",
+          "customer_id": "C003679",
+          "effective_date": "2024-10-15",
+          "expiration_date": "2025-10-15",
+          "premium_amount": "1296.53",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR004000",
+          "policy_id": "P003999",
+          "customer_id": "UNKNOWN_CUSTOMER",
+          "effective_date": "2024-06-15",
+          "expiration_date": "2024-05-16",
+          "premium_amount": "6872.68",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness",
+            "policy_date_validity",
+            "policy_customer_integrity"
+          ]
+        },
+        {
+          "row_id": "PR004200",
+          "policy_id": "P004200",
+          "customer_id": "C007351",
+          "effective_date": "2024-05-16",
+          "expiration_date": "2024-04-16",
+          "premium_amount": "22913.75",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR004249",
+          "policy_id": "P004249",
+          "customer_id": "C004494",
+          "effective_date": "2024-04-28",
+          "expiration_date": "2025-04-28",
+          "premium_amount": "14254.57",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR004250",
+          "policy_id": "P004249",
+          "customer_id": "C008483",
+          "effective_date": "2024-05-22",
+          "expiration_date": "2025-05-22",
+          "premium_amount": "16637.88",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR004400",
+          "policy_id": "P004400",
+          "customer_id": "C008422",
+          "effective_date": "2024-01-01",
+          "expiration_date": "2023-12-02",
+          "premium_amount": "8935.67",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR004499",
+          "policy_id": "P004499",
+          "customer_id": "C002310",
+          "effective_date": "2024-06-07",
+          "expiration_date": "2025-06-07",
+          "premium_amount": "13773.14",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR004500",
+          "policy_id": "P004499",
+          "customer_id": "UNKNOWN_CUSTOMER",
+          "effective_date": "2024-08-17",
+          "expiration_date": "2025-08-17",
+          "premium_amount": "756.88",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness",
+            "policy_customer_integrity"
+          ]
+        },
+        {
+          "row_id": "PR004600",
+          "policy_id": "P004600",
+          "customer_id": "C007224",
+          "effective_date": "2024-05-31",
+          "expiration_date": "2024-05-01",
+          "premium_amount": "5803.72",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR004749",
+          "policy_id": "P004749",
+          "customer_id": "C000779",
+          "effective_date": "2024-08-20",
+          "expiration_date": "2025-08-20",
+          "premium_amount": "14860.34",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR004750",
+          "policy_id": "P004749",
+          "customer_id": "C003632",
+          "effective_date": "2024-09-03",
+          "expiration_date": "2025-09-03",
+          "premium_amount": "19593.73",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR004800",
+          "policy_id": "P004800",
+          "customer_id": "C003753",
+          "effective_date": "2024-04-26",
+          "expiration_date": "2024-03-27",
+          "premium_amount": "4788.73",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR004999",
+          "policy_id": "P004999",
+          "customer_id": "C004504",
+          "effective_date": "2024-10-26",
+          "expiration_date": "2025-10-26",
+          "premium_amount": "1330.24",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR005000",
+          "policy_id": "P004999",
+          "customer_id": "UNKNOWN_CUSTOMER",
+          "effective_date": "2024-04-09",
+          "expiration_date": "2024-03-10",
+          "premium_amount": "6047.32",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness",
+            "policy_date_validity",
+            "policy_customer_integrity"
+          ]
+        },
+        {
+          "row_id": "PR005200",
+          "policy_id": "P005200",
+          "customer_id": "C003878",
+          "effective_date": "2024-02-12",
+          "expiration_date": "2024-01-13",
+          "premium_amount": "24078.14",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR005249",
+          "policy_id": "P005249",
+          "customer_id": "C003651",
+          "effective_date": "2024-05-07",
+          "expiration_date": "2025-05-07",
+          "premium_amount": "12480.72",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR005250",
+          "policy_id": "P005249",
+          "customer_id": "C006048",
+          "effective_date": "2024-12-10",
+          "expiration_date": "2025-12-10",
+          "premium_amount": "10110.17",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR005400",
+          "policy_id": "P005400",
+          "customer_id": "C005537",
+          "effective_date": "2024-09-09",
+          "expiration_date": "2024-08-10",
+          "premium_amount": "19820.48",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR005499",
+          "policy_id": "P005499",
+          "customer_id": "C001329",
+          "effective_date": "2024-11-27",
+          "expiration_date": "2025-11-27",
+          "premium_amount": "3296.69",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR005500",
+          "policy_id": "P005499",
+          "customer_id": "UNKNOWN_CUSTOMER",
+          "effective_date": "2024-09-26",
+          "expiration_date": "2025-09-26",
+          "premium_amount": "10999.0",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness",
+            "policy_customer_integrity"
+          ]
+        },
+        {
+          "row_id": "PR005600",
+          "policy_id": "P005600",
+          "customer_id": "C009750",
+          "effective_date": "2024-11-14",
+          "expiration_date": "2024-10-15",
+          "premium_amount": "23356.28",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR005749",
+          "policy_id": "P005749",
+          "customer_id": "C005890",
+          "effective_date": "2024-09-21",
+          "expiration_date": "2025-09-21",
+          "premium_amount": "18575.35",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR005750",
+          "policy_id": "P005749",
+          "customer_id": "C009150",
+          "effective_date": "2024-11-13",
+          "expiration_date": "2025-11-13",
+          "premium_amount": "13596.16",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR005800",
+          "policy_id": "P005800",
+          "customer_id": "C004593",
+          "effective_date": "2024-01-17",
+          "expiration_date": "2023-12-18",
+          "premium_amount": "14278.88",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR005999",
+          "policy_id": "P005999",
+          "customer_id": "C007465",
+          "effective_date": "2024-05-04",
+          "expiration_date": "2025-05-04",
+          "premium_amount": "5723.74",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR006000",
+          "policy_id": "P005999",
+          "customer_id": "UNKNOWN_CUSTOMER",
+          "effective_date": "2024-02-16",
+          "expiration_date": "2024-01-17",
+          "premium_amount": "6706.6",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness",
+            "policy_date_validity",
+            "policy_customer_integrity"
+          ]
+        },
+        {
+          "row_id": "PR006200",
+          "policy_id": "P006200",
+          "customer_id": "C001360",
+          "effective_date": "2024-12-07",
+          "expiration_date": "2024-11-07",
+          "premium_amount": "19641.28",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR006249",
+          "policy_id": "P006249",
+          "customer_id": "C003944",
+          "effective_date": "2024-04-19",
+          "expiration_date": "2025-04-19",
+          "premium_amount": "18670.76",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR006250",
+          "policy_id": "P006249",
+          "customer_id": "C004997",
+          "effective_date": "2024-08-15",
+          "expiration_date": "2025-08-15",
+          "premium_amount": "546.08",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR006400",
+          "policy_id": "P006400",
+          "customer_id": "C001909",
+          "effective_date": "2024-10-12",
+          "expiration_date": "2024-09-12",
+          "premium_amount": "11611.87",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR006499",
+          "policy_id": "P006499",
+          "customer_id": "C008094",
+          "effective_date": "2024-07-03",
+          "expiration_date": "2025-07-03",
+          "premium_amount": "7790.16",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR006500",
+          "policy_id": "P006499",
+          "customer_id": "UNKNOWN_CUSTOMER",
+          "effective_date": "2024-02-04",
+          "expiration_date": "2025-02-03",
+          "premium_amount": "10259.55",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness",
+            "policy_customer_integrity"
+          ]
+        },
+        {
+          "row_id": "PR006600",
+          "policy_id": "P006600",
+          "customer_id": "C006629",
+          "effective_date": "2024-11-13",
+          "expiration_date": "2024-10-14",
+          "premium_amount": "12571.38",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR006749",
+          "policy_id": "P006749",
+          "customer_id": "C002326",
+          "effective_date": "2024-08-30",
+          "expiration_date": "2025-08-30",
+          "premium_amount": "10077.25",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR006750",
+          "policy_id": "P006749",
+          "customer_id": "C005345",
+          "effective_date": "2024-10-09",
+          "expiration_date": "2025-10-09",
+          "premium_amount": "20352.68",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR006800",
+          "policy_id": "P006800",
+          "customer_id": "C007060",
+          "effective_date": "2024-08-18",
+          "expiration_date": "2024-07-19",
+          "premium_amount": "9089.53",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR006999",
+          "policy_id": "P006999",
+          "customer_id": "C001572",
+          "effective_date": "2024-09-07",
+          "expiration_date": "2025-09-07",
+          "premium_amount": "10476.81",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR007000",
+          "policy_id": "P006999",
+          "customer_id": "UNKNOWN_CUSTOMER",
+          "effective_date": "2024-10-24",
+          "expiration_date": "2024-09-24",
+          "premium_amount": "23661.59",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness",
+            "policy_date_validity",
+            "policy_customer_integrity"
+          ]
+        },
+        {
+          "row_id": "PR007200",
+          "policy_id": "P007200",
+          "customer_id": "C006643",
+          "effective_date": "2024-07-12",
+          "expiration_date": "2024-06-12",
+          "premium_amount": "7987.55",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR007249",
+          "policy_id": "P007249",
+          "customer_id": "C001463",
+          "effective_date": "2024-08-22",
+          "expiration_date": "2025-08-22",
+          "premium_amount": "7878.88",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR007250",
+          "policy_id": "P007249",
+          "customer_id": "C000768",
+          "effective_date": "2024-07-04",
+          "expiration_date": "2025-07-04",
+          "premium_amount": "13263.64",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR007400",
+          "policy_id": "P007400",
+          "customer_id": "C004054",
+          "effective_date": "2024-10-21",
+          "expiration_date": "2024-09-21",
+          "premium_amount": "13035.48",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR007499",
+          "policy_id": "P007499",
+          "customer_id": "C009488",
+          "effective_date": "2024-11-09",
+          "expiration_date": "2025-11-09",
+          "premium_amount": "9788.33",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR007500",
+          "policy_id": "P007499",
+          "customer_id": "UNKNOWN_CUSTOMER",
+          "effective_date": "2024-01-31",
+          "expiration_date": "2025-01-30",
+          "premium_amount": "10900.88",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness",
+            "policy_customer_integrity"
+          ]
+        },
+        {
+          "row_id": "PR007600",
+          "policy_id": "P007600",
+          "customer_id": "C001508",
+          "effective_date": "2024-12-17",
+          "expiration_date": "2024-11-17",
+          "premium_amount": "23910.97",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR007749",
+          "policy_id": "P007749",
+          "customer_id": "C006862",
+          "effective_date": "2024-04-26",
+          "expiration_date": "2025-04-26",
+          "premium_amount": "15115.99",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR007750",
+          "policy_id": "P007749",
+          "customer_id": "C004256",
+          "effective_date": "2024-11-10",
+          "expiration_date": "2025-11-10",
+          "premium_amount": "8752.01",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR007800",
+          "policy_id": "P007800",
+          "customer_id": "C009444",
+          "effective_date": "2024-11-26",
+          "expiration_date": "2024-10-27",
+          "premium_amount": "14996.47",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR007999",
+          "policy_id": "P007999",
+          "customer_id": "C009850",
+          "effective_date": "2024-11-09",
+          "expiration_date": "2025-11-09",
+          "premium_amount": "21329.99",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR008000",
+          "policy_id": "P007999",
+          "customer_id": "UNKNOWN_CUSTOMER",
+          "effective_date": "2024-03-03",
+          "expiration_date": "2024-02-02",
+          "premium_amount": "17246.37",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness",
+            "policy_date_validity",
+            "policy_customer_integrity"
+          ]
+        },
+        {
+          "row_id": "PR008200",
+          "policy_id": "P008200",
+          "customer_id": "C002140",
+          "effective_date": "2024-09-02",
+          "expiration_date": "2024-08-03",
+          "premium_amount": "5025.22",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        },
+        {
+          "row_id": "PR008249",
+          "policy_id": "P008249",
+          "customer_id": "C005996",
+          "effective_date": "2024-07-05",
+          "expiration_date": "2025-07-05",
+          "premium_amount": "16339.77",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR008250",
+          "policy_id": "P008249",
+          "customer_id": "C006931",
+          "effective_date": "2024-09-27",
+          "expiration_date": "2025-09-27",
+          "premium_amount": "19694.34",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_id_uniqueness"
+          ]
+        },
+        {
+          "row_id": "PR008400",
+          "policy_id": "P008400",
+          "customer_id": "C004620",
+          "effective_date": "2024-03-06",
+          "expiration_date": "2024-02-05",
+          "premium_amount": "5576.58",
+          "policy_status": "ACTIVE",
+          "_errors": [
+            "policy_date_validity"
+          ]
+        }
+      ],
+      "execution_seconds": 0.069
+    },
+    {
+      "table": "claims",
+      "input_records": 50000,
+      "valid_records": 49400,
+      "quarantined_records": 600,
+      "selected_rules": 3,
+      "total_rule_violations": 825,
+      "quality_score_pct": 98.8,
+      "rule_metrics": [
+        {
+          "rule": "claim_amount_validity",
+          "failed_records": 500,
+          "violations": 500,
+          "pass_rate_pct": 99.0
+        },
+        {
+          "rule": "claim_status_validity",
+          "failed_records": 125,
+          "violations": 125,
+          "pass_rate_pct": 99.75
+        },
+        {
+          "rule": "claim_policy_integrity",
+          "failed_records": 200,
+          "violations": 200,
+          "pass_rate_pct": 99.6
+        }
+      ],
+      "quarantined_row_ids": [
+        "CLR000100",
+        "CLR000200",
+        "CLR000250",
+        "CLR000300",
+        "CLR000400",
+        "CLR000500",
+        "CLR000600",
+        "CLR000700",
+        "CLR000750",
+        "CLR000800",
+        "CLR000900",
+        "CLR001000",
+        "CLR001100",
+        "CLR001200",
+        "CLR001250",
+        "CLR001300",
+        "CLR001400",
+        "CLR001500",
+        "CLR001600",
+        "CLR001700",
+        "CLR001750",
+        "CLR001800",
+        "CLR001900",
+        "CLR002000",
+        "CLR002100",
+        "CLR002200",
+        "CLR002250",
+        "CLR002300",
+        "CLR002400",
+        "CLR002500",
+        "CLR002600",
+        "CLR002700",
+        "CLR002750",
+        "CLR002800",
+        "CLR002900",
+        "CLR003000",
+        "CLR003100",
+        "CLR003200",
+        "CLR003250",
+        "CLR003300",
+        "CLR003400",
+        "CLR003500",
+        "CLR003600",
+        "CLR003700",
+        "CLR003750",
+        "CLR003800",
+        "CLR003900",
+        "CLR004000",
+        "CLR004100",
+        "CLR004200",
+        "CLR004250",
+        "CLR004300",
+        "CLR004400",
+        "CLR004500",
+        "CLR004600",
+        "CLR004700",
+        "CLR004750",
+        "CLR004800",
+        "CLR004900",
+        "CLR005000",
+        "CLR005100",
+        "CLR005200",
+        "CLR005250",
+        "CLR005300",
+        "CLR005400",
+        "CLR005500",
+        "CLR005600",
+        "CLR005700",
+        "CLR005750",
+        "CLR005800",
+        "CLR005900",
+        "CLR006000",
+        "CLR006100",
+        "CLR006200",
+        "CLR006250",
+        "CLR006300",
+        "CLR006400",
+        "CLR006500",
+        "CLR006600",
+        "CLR006700",
+        "CLR006750",
+        "CLR006800",
+        "CLR006900",
+        "CLR007000",
+        "CLR007100",
+        "CLR007200",
+        "CLR007250",
+        "CLR007300",
+        "CLR007400",
+        "CLR007500",
+        "CLR007600",
+        "CLR007700",
+        "CLR007750",
+        "CLR007800",
+        "CLR007900",
+        "CLR008000",
+        "CLR008100",
+        "CLR008200",
+        "CLR008250",
+        "CLR008300",
+        "CLR008400",
+        "CLR008500",
+        "CLR008600",
+        "CLR008700",
+        "CLR008750",
+        "CLR008800",
+        "CLR008900",
+        "CLR009000",
+        "CLR009100",
+        "CLR009200",
+        "CLR009250",
+        "CLR009300",
+        "CLR009400",
+        "CLR009500",
+        "CLR009600",
+        "CLR009700",
+        "CLR009750",
+        "CLR009800",
+        "CLR009900",
+        "CLR010000",
+        "CLR010100",
+        "CLR010200",
+        "CLR010250",
+        "CLR010300",
+        "CLR010400",
+        "CLR010500",
+        "CLR010600",
+        "CLR010700",
+        "CLR010750",
+        "CLR010800",
+        "CLR010900",
+        "CLR011000",
+        "CLR011100",
+        "CLR011200",
+        "CLR011250",
+        "CLR011300",
+        "CLR011400",
+        "CLR011500",
+        "CLR011600",
+        "CLR011700",
+        "CLR011750",
+        "CLR011800",
+        "CLR011900",
+        "CLR012000",
+        "CLR012100",
+        "CLR012200",
+        "CLR012250",
+        "CLR012300",
+        "CLR012400",
+        "CLR012500",
+        "CLR012600",
+        "CLR012700",
+        "CLR012750",
+        "CLR012800",
+        "CLR012900",
+        "CLR013000",
+        "CLR013100",
+        "CLR013200",
+        "CLR013250",
+        "CLR013300",
+        "CLR013400",
+        "CLR013500",
+        "CLR013600",
+        "CLR013700",
+        "CLR013750",
+        "CLR013800",
+        "CLR013900",
+        "CLR014000",
+        "CLR014100",
+        "CLR014200",
+        "CLR014250",
+        "CLR014300",
+        "CLR014400",
+        "CLR014500",
+        "CLR014600",
+        "CLR014700",
+        "CLR014750",
+        "CLR014800",
+        "CLR014900",
+        "CLR015000",
+        "CLR015100",
+        "CLR015200",
+        "CLR015250",
+        "CLR015300",
+        "CLR015400",
+        "CLR015500",
+        "CLR015600",
+        "CLR015700",
+        "CLR015750",
+        "CLR015800",
+        "CLR015900",
+        "CLR016000",
+        "CLR016100",
+        "CLR016200",
+        "CLR016250",
+        "CLR016300",
+        "CLR016400",
+        "CLR016500",
+        "CLR016600",
+        "CLR016700",
+        "CLR016750",
+        "CLR016800",
+        "CLR016900",
+        "CLR017000",
+        "CLR017100",
+        "CLR017200",
+        "CLR017250",
+        "CLR017300",
+        "CLR017400",
+        "CLR017500",
+        "CLR017600",
+        "CLR017700",
+        "CLR017750",
+        "CLR017800",
+        "CLR017900",
+        "CLR018000",
+        "CLR018100",
+        "CLR018200",
+        "CLR018250",
+        "CLR018300",
+        "CLR018400",
+        "CLR018500",
+        "CLR018600",
+        "CLR018700",
+        "CLR018750",
+        "CLR018800",
+        "CLR018900",
+        "CLR019000",
+        "CLR019100",
+        "CLR019200",
+        "CLR019250",
+        "CLR019300",
+        "CLR019400",
+        "CLR019500",
+        "CLR019600",
+        "CLR019700",
+        "CLR019750",
+        "CLR019800",
+        "CLR019900",
+        "CLR020000",
+        "CLR020100",
+        "CLR020200",
+        "CLR020250",
+        "CLR020300",
+        "CLR020400",
+        "CLR020500",
+        "CLR020600",
+        "CLR020700",
+        "CLR020750",
+        "CLR020800",
+        "CLR020900",
+        "CLR021000",
+        "CLR021100",
+        "CLR021200",
+        "CLR021250",
+        "CLR021300",
+        "CLR021400",
+        "CLR021500",
+        "CLR021600",
+        "CLR021700",
+        "CLR021750",
+        "CLR021800",
+        "CLR021900",
+        "CLR022000",
+        "CLR022100",
+        "CLR022200",
+        "CLR022250",
+        "CLR022300",
+        "CLR022400",
+        "CLR022500",
+        "CLR022600",
+        "CLR022700",
+        "CLR022750",
+        "CLR022800",
+        "CLR022900",
+        "CLR023000",
+        "CLR023100",
+        "CLR023200",
+        "CLR023250",
+        "CLR023300",
+        "CLR023400",
+        "CLR023500",
+        "CLR023600",
+        "CLR023700",
+        "CLR023750",
+        "CLR023800",
+        "CLR023900",
+        "CLR024000",
+        "CLR024100",
+        "CLR024200",
+        "CLR024250",
+        "CLR024300",
+        "CLR024400",
+        "CLR024500",
+        "CLR024600",
+        "CLR024700",
+        "CLR024750",
+        "CLR024800",
+        "CLR024900",
+        "CLR025000",
+        "CLR025100",
+        "CLR025200",
+        "CLR025250",
+        "CLR025300",
+        "CLR025400",
+        "CLR025500",
+        "CLR025600",
+        "CLR025700",
+        "CLR025750",
+        "CLR025800",
+        "CLR025900",
+        "CLR026000",
+        "CLR026100",
+        "CLR026200",
+        "CLR026250",
+        "CLR026300",
+        "CLR026400",
+        "CLR026500",
+        "CLR026600",
+        "CLR026700",
+        "CLR026750",
+        "CLR026800",
+        "CLR026900",
+        "CLR027000",
+        "CLR027100",
+        "CLR027200",
+        "CLR027250",
+        "CLR027300",
+        "CLR027400",
+        "CLR027500",
+        "CLR027600",
+        "CLR027700",
+        "CLR027750",
+        "CLR027800",
+        "CLR027900",
+        "CLR028000",
+        "CLR028100",
+        "CLR028200",
+        "CLR028250",
+        "CLR028300",
+        "CLR028400",
+        "CLR028500",
+        "CLR028600",
+        "CLR028700",
+        "CLR028750",
+        "CLR028800",
+        "CLR028900",
+        "CLR029000",
+        "CLR029100",
+        "CLR029200",
+        "CLR029250",
+        "CLR029300",
+        "CLR029400",
+        "CLR029500",
+        "CLR029600",
+        "CLR029700",
+        "CLR029750",
+        "CLR029800",
+        "CLR029900",
+        "CLR030000",
+        "CLR030100",
+        "CLR030200",
+        "CLR030250",
+        "CLR030300",
+        "CLR030400",
+        "CLR030500",
+        "CLR030600",
+        "CLR030700",
+        "CLR030750",
+        "CLR030800",
+        "CLR030900",
+        "CLR031000",
+        "CLR031100",
+        "CLR031200",
+        "CLR031250",
+        "CLR031300",
+        "CLR031400",
+        "CLR031500",
+        "CLR031600",
+        "CLR031700",
+        "CLR031750",
+        "CLR031800",
+        "CLR031900",
+        "CLR032000",
+        "CLR032100",
+        "CLR032200",
+        "CLR032250",
+        "CLR032300",
+        "CLR032400",
+        "CLR032500",
+        "CLR032600",
+        "CLR032700",
+        "CLR032750",
+        "CLR032800",
+        "CLR032900",
+        "CLR033000",
+        "CLR033100",
+        "CLR033200",
+        "CLR033250",
+        "CLR033300",
+        "CLR033400",
+        "CLR033500",
+        "CLR033600",
+        "CLR033700",
+        "CLR033750",
+        "CLR033800",
+        "CLR033900",
+        "CLR034000",
+        "CLR034100",
+        "CLR034200",
+        "CLR034250",
+        "CLR034300",
+        "CLR034400",
+        "CLR034500",
+        "CLR034600",
+        "CLR034700",
+        "CLR034750",
+        "CLR034800",
+        "CLR034900",
+        "CLR035000",
+        "CLR035100",
+        "CLR035200",
+        "CLR035250",
+        "CLR035300",
+        "CLR035400",
+        "CLR035500",
+        "CLR035600",
+        "CLR035700",
+        "CLR035750",
+        "CLR035800",
+        "CLR035900",
+        "CLR036000",
+        "CLR036100",
+        "CLR036200",
+        "CLR036250",
+        "CLR036300",
+        "CLR036400",
+        "CLR036500",
+        "CLR036600",
+        "CLR036700",
+        "CLR036750",
+        "CLR036800",
+        "CLR036900",
+        "CLR037000",
+        "CLR037100",
+        "CLR037200",
+        "CLR037250",
+        "CLR037300",
+        "CLR037400",
+        "CLR037500",
+        "CLR037600",
+        "CLR037700",
+        "CLR037750",
+        "CLR037800",
+        "CLR037900",
+        "CLR038000",
+        "CLR038100",
+        "CLR038200",
+        "CLR038250",
+        "CLR038300",
+        "CLR038400",
+        "CLR038500",
+        "CLR038600",
+        "CLR038700",
+        "CLR038750",
+        "CLR038800",
+        "CLR038900",
+        "CLR039000",
+        "CLR039100",
+        "CLR039200",
+        "CLR039250",
+        "CLR039300",
+        "CLR039400",
+        "CLR039500",
+        "CLR039600",
+        "CLR039700",
+        "CLR039750",
+        "CLR039800",
+        "CLR039900",
+        "CLR040000",
+        "CLR040100",
+        "CLR040200",
+        "CLR040250",
+        "CLR040300",
+        "CLR040400",
+        "CLR040500",
+        "CLR040600",
+        "CLR040700",
+        "CLR040750",
+        "CLR040800",
+        "CLR040900",
+        "CLR041000",
+        "CLR041100",
+        "CLR041200",
+        "CLR041250",
+        "CLR041300",
+        "CLR041400",
+        "CLR041500",
+        "CLR041600",
+        "CLR041700",
+        "CLR041750",
+        "CLR041800",
+        "CLR041900",
+        "CLR042000",
+        "CLR042100",
+        "CLR042200",
+        "CLR042250",
+        "CLR042300",
+        "CLR042400",
+        "CLR042500",
+        "CLR042600",
+        "CLR042700",
+        "CLR042750",
+        "CLR042800",
+        "CLR042900",
+        "CLR043000",
+        "CLR043100",
+        "CLR043200",
+        "CLR043250",
+        "CLR043300",
+        "CLR043400",
+        "CLR043500",
+        "CLR043600",
+        "CLR043700",
+        "CLR043750",
+        "CLR043800",
+        "CLR043900",
+        "CLR044000",
+        "CLR044100",
+        "CLR044200",
+        "CLR044250",
+        "CLR044300",
+        "CLR044400",
+        "CLR044500",
+        "CLR044600",
+        "CLR044700",
+        "CLR044750",
+        "CLR044800",
+        "CLR044900",
+        "CLR045000",
+        "CLR045100",
+        "CLR045200",
+        "CLR045250",
+        "CLR045300",
+        "CLR045400",
+        "CLR045500",
+        "CLR045600",
+        "CLR045700",
+        "CLR045750",
+        "CLR045800",
+        "CLR045900",
+        "CLR046000",
+        "CLR046100",
+        "CLR046200",
+        "CLR046250",
+        "CLR046300",
+        "CLR046400",
+        "CLR046500",
+        "CLR046600",
+        "CLR046700",
+        "CLR046750",
+        "CLR046800",
+        "CLR046900",
+        "CLR047000",
+        "CLR047100",
+        "CLR047200",
+        "CLR047250",
+        "CLR047300",
+        "CLR047400",
+        "CLR047500",
+        "CLR047600",
+        "CLR047700",
+        "CLR047750",
+        "CLR047800",
+        "CLR047900",
+        "CLR048000",
+        "CLR048100",
+        "CLR048200",
+        "CLR048250",
+        "CLR048300",
+        "CLR048400",
+        "CLR048500",
+        "CLR048600",
+        "CLR048700",
+        "CLR048750",
+        "CLR048800",
+        "CLR048900",
+        "CLR049000",
+        "CLR049100",
+        "CLR049200",
+        "CLR049250",
+        "CLR049300",
+        "CLR049400",
+        "CLR049500",
+        "CLR049600",
+        "CLR049700",
+        "CLR049750",
+        "CLR049800",
+        "CLR049900",
+        "CLR050000"
+      ],
+      "quarantine_sample": [
+        {
+          "row_id": "CLR000100",
+          "claim_id": "CL000100",
+          "policy_id": "P003961",
+          "claim_date": "2024-08-14",
+          "claim_amount": "-62354.31",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR000200",
+          "claim_id": "CL000200",
+          "policy_id": "P004995",
+          "claim_date": "2025-01-15",
+          "claim_amount": "-51783.25",
+          "claim_status": "OPEN",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR000250",
+          "claim_id": "CL000250",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2024-03-31",
+          "claim_amount": "26221.87",
+          "claim_status": "OPEN",
+          "_errors": [
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR000300",
+          "claim_id": "CL000300",
+          "policy_id": "P020207",
+          "claim_date": "2024-06-22",
+          "claim_amount": "-83363.03",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR000400",
+          "claim_id": "CL000400",
+          "policy_id": "P022517",
+          "claim_date": "2024-09-05",
+          "claim_amount": "-26634.49",
+          "claim_status": "INVALID",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_status_validity"
+          ]
+        },
+        {
+          "row_id": "CLR000500",
+          "claim_id": "CL000500",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2025-08-04",
+          "claim_amount": "-51020.15",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR000600",
+          "claim_id": "CL000600",
+          "policy_id": "P016259",
+          "claim_date": "2025-01-05",
+          "claim_amount": "-56379.11",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR000700",
+          "claim_id": "CL000700",
+          "policy_id": "P019292",
+          "claim_date": "2025-03-07",
+          "claim_amount": "-56681.85",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR000750",
+          "claim_id": "CL000750",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2024-10-27",
+          "claim_amount": "55282.39",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR000800",
+          "claim_id": "CL000800",
+          "policy_id": "P009972",
+          "claim_date": "2024-06-27",
+          "claim_amount": "-53892.0",
+          "claim_status": "INVALID",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_status_validity"
+          ]
+        },
+        {
+          "row_id": "CLR000900",
+          "claim_id": "CL000900",
+          "policy_id": "P022607",
+          "claim_date": "2024-06-11",
+          "claim_amount": "-89669.63",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR001000",
+          "claim_id": "CL001000",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2025-02-01",
+          "claim_amount": "-97806.24",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR001100",
+          "claim_id": "CL001100",
+          "policy_id": "P003619",
+          "claim_date": "2025-03-08",
+          "claim_amount": "-52825.74",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR001200",
+          "claim_id": "CL001200",
+          "policy_id": "P018163",
+          "claim_date": "2025-01-19",
+          "claim_amount": "-88256.92",
+          "claim_status": "INVALID",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_status_validity"
+          ]
+        },
+        {
+          "row_id": "CLR001250",
+          "claim_id": "CL001250",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2024-09-05",
+          "claim_amount": "58104.97",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR001300",
+          "claim_id": "CL001300",
+          "policy_id": "P017841",
+          "claim_date": "2025-02-09",
+          "claim_amount": "-89985.32",
+          "claim_status": "OPEN",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR001400",
+          "claim_id": "CL001400",
+          "policy_id": "P012554",
+          "claim_date": "2024-06-15",
+          "claim_amount": "-30404.38",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR001500",
+          "claim_id": "CL001500",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2024-12-17",
+          "claim_amount": "-51002.75",
+          "claim_status": "OPEN",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR001600",
+          "claim_id": "CL001600",
+          "policy_id": "P016048",
+          "claim_date": "2025-07-28",
+          "claim_amount": "-26625.06",
+          "claim_status": "INVALID",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_status_validity"
+          ]
+        },
+        {
+          "row_id": "CLR001700",
+          "claim_id": "CL001700",
+          "policy_id": "P011077",
+          "claim_date": "2025-06-02",
+          "claim_amount": "-46498.87",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR001750",
+          "claim_id": "CL001750",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2024-09-12",
+          "claim_amount": "95366.62",
+          "claim_status": "OPEN",
+          "_errors": [
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR001800",
+          "claim_id": "CL001800",
+          "policy_id": "P011978",
+          "claim_date": "2025-07-20",
+          "claim_amount": "-16125.6",
+          "claim_status": "OPEN",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR001900",
+          "claim_id": "CL001900",
+          "policy_id": "P012784",
+          "claim_date": "2024-11-14",
+          "claim_amount": "-40508.95",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR002000",
+          "claim_id": "CL002000",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2024-11-07",
+          "claim_amount": "-72782.11",
+          "claim_status": "INVALID",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_status_validity",
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR002100",
+          "claim_id": "CL002100",
+          "policy_id": "P004958",
+          "claim_date": "2025-08-22",
+          "claim_amount": "-9300.11",
+          "claim_status": "OPEN",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR002200",
+          "claim_id": "CL002200",
+          "policy_id": "P009092",
+          "claim_date": "2025-04-18",
+          "claim_amount": "-67488.95",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR002250",
+          "claim_id": "CL002250",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2024-07-18",
+          "claim_amount": "10391.19",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR002300",
+          "claim_id": "CL002300",
+          "policy_id": "P021843",
+          "claim_date": "2024-07-04",
+          "claim_amount": "-63035.45",
+          "claim_status": "OPEN",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR002400",
+          "claim_id": "CL002400",
+          "policy_id": "P003455",
+          "claim_date": "2024-07-09",
+          "claim_amount": "-19127.68",
+          "claim_status": "INVALID",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_status_validity"
+          ]
+        },
+        {
+          "row_id": "CLR002500",
+          "claim_id": "CL002500",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2024-08-21",
+          "claim_amount": "-50004.53",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR002600",
+          "claim_id": "CL002600",
+          "policy_id": "P016636",
+          "claim_date": "2024-12-16",
+          "claim_amount": "-76993.63",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR002700",
+          "claim_id": "CL002700",
+          "policy_id": "P024610",
+          "claim_date": "2024-07-16",
+          "claim_amount": "-53558.43",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR002750",
+          "claim_id": "CL002750",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2025-04-06",
+          "claim_amount": "15092.73",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR002800",
+          "claim_id": "CL002800",
+          "policy_id": "P018859",
+          "claim_date": "2025-03-16",
+          "claim_amount": "-20975.88",
+          "claim_status": "INVALID",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_status_validity"
+          ]
+        },
+        {
+          "row_id": "CLR002900",
+          "claim_id": "CL002900",
+          "policy_id": "P003536",
+          "claim_date": "2025-06-20",
+          "claim_amount": "-86387.31",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR003000",
+          "claim_id": "CL003000",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2024-11-05",
+          "claim_amount": "-52100.67",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR003100",
+          "claim_id": "CL003100",
+          "policy_id": "P014300",
+          "claim_date": "2024-11-23",
+          "claim_amount": "-61962.11",
+          "claim_status": "OPEN",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR003200",
+          "claim_id": "CL003200",
+          "policy_id": "P023586",
+          "claim_date": "2025-03-10",
+          "claim_amount": "-56964.68",
+          "claim_status": "INVALID",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_status_validity"
+          ]
+        },
+        {
+          "row_id": "CLR003250",
+          "claim_id": "CL003250",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2024-12-24",
+          "claim_amount": "32418.37",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR003300",
+          "claim_id": "CL003300",
+          "policy_id": "P019052",
+          "claim_date": "2024-05-29",
+          "claim_amount": "-59619.15",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR003400",
+          "claim_id": "CL003400",
+          "policy_id": "P016831",
+          "claim_date": "2025-01-22",
+          "claim_amount": "-25471.7",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR003500",
+          "claim_id": "CL003500",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2024-10-27",
+          "claim_amount": "-71131.05",
+          "claim_status": "OPEN",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR003600",
+          "claim_id": "CL003600",
+          "policy_id": "P015195",
+          "claim_date": "2024-09-16",
+          "claim_amount": "-95417.6",
+          "claim_status": "INVALID",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_status_validity"
+          ]
+        },
+        {
+          "row_id": "CLR003700",
+          "claim_id": "CL003700",
+          "policy_id": "P003102",
+          "claim_date": "2024-06-03",
+          "claim_amount": "-90981.8",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR003750",
+          "claim_id": "CL003750",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2024-08-03",
+          "claim_amount": "22054.32",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR003800",
+          "claim_id": "CL003800",
+          "policy_id": "P005645",
+          "claim_date": "2024-06-27",
+          "claim_amount": "-60478.86",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR003900",
+          "claim_id": "CL003900",
+          "policy_id": "P022369",
+          "claim_date": "2025-06-26",
+          "claim_amount": "-45544.63",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR004000",
+          "claim_id": "CL004000",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2024-09-17",
+          "claim_amount": "-71738.91",
+          "claim_status": "INVALID",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_status_validity",
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR004100",
+          "claim_id": "CL004100",
+          "policy_id": "P024282",
+          "claim_date": "2024-06-19",
+          "claim_amount": "-63847.78",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR004200",
+          "claim_id": "CL004200",
+          "policy_id": "P001062",
+          "claim_date": "2024-11-10",
+          "claim_amount": "-42985.48",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR004250",
+          "claim_id": "CL004250",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2024-07-21",
+          "claim_amount": "11644.45",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR004300",
+          "claim_id": "CL004300",
+          "policy_id": "P024478",
+          "claim_date": "2024-05-12",
+          "claim_amount": "-47793.04",
+          "claim_status": "OPEN",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR004400",
+          "claim_id": "CL004400",
+          "policy_id": "P015569",
+          "claim_date": "2025-02-02",
+          "claim_amount": "-31105.31",
+          "claim_status": "INVALID",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_status_validity"
+          ]
+        },
+        {
+          "row_id": "CLR004500",
+          "claim_id": "CL004500",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2025-02-06",
+          "claim_amount": "-75507.17",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR004600",
+          "claim_id": "CL004600",
+          "policy_id": "P023395",
+          "claim_date": "2024-04-10",
+          "claim_amount": "-93916.53",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR004700",
+          "claim_id": "CL004700",
+          "policy_id": "P004095",
+          "claim_date": "2024-08-14",
+          "claim_amount": "-73533.8",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR004750",
+          "claim_id": "CL004750",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2024-06-23",
+          "claim_amount": "62898.09",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR004800",
+          "claim_id": "CL004800",
+          "policy_id": "P024513",
+          "claim_date": "2025-03-06",
+          "claim_amount": "-69216.36",
+          "claim_status": "INVALID",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_status_validity"
+          ]
+        },
+        {
+          "row_id": "CLR004900",
+          "claim_id": "CL004900",
+          "policy_id": "P021481",
+          "claim_date": "2024-12-13",
+          "claim_amount": "-10700.56",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR005000",
+          "claim_id": "CL005000",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2025-03-25",
+          "claim_amount": "-15186.14",
+          "claim_status": "OPEN",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR005100",
+          "claim_id": "CL005100",
+          "policy_id": "P024877",
+          "claim_date": "2025-02-26",
+          "claim_amount": "-43583.89",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR005200",
+          "claim_id": "CL005200",
+          "policy_id": "P010504",
+          "claim_date": "2025-06-08",
+          "claim_amount": "-98988.29",
+          "claim_status": "INVALID",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_status_validity"
+          ]
+        },
+        {
+          "row_id": "CLR005250",
+          "claim_id": "CL005250",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2024-10-10",
+          "claim_amount": "29993.95",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR005300",
+          "claim_id": "CL005300",
+          "policy_id": "P004998",
+          "claim_date": "2024-05-23",
+          "claim_amount": "-64521.93",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR005400",
+          "claim_id": "CL005400",
+          "policy_id": "P003799",
+          "claim_date": "2024-11-05",
+          "claim_amount": "-116.94",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR005500",
+          "claim_id": "CL005500",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2024-08-07",
+          "claim_amount": "-36475.84",
+          "claim_status": "OPEN",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR005600",
+          "claim_id": "CL005600",
+          "policy_id": "P024271",
+          "claim_date": "2024-04-11",
+          "claim_amount": "-79932.43",
+          "claim_status": "INVALID",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_status_validity"
+          ]
+        },
+        {
+          "row_id": "CLR005700",
+          "claim_id": "CL005700",
+          "policy_id": "P021830",
+          "claim_date": "2025-03-15",
+          "claim_amount": "-23986.95",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR005750",
+          "claim_id": "CL005750",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2024-10-18",
+          "claim_amount": "84823.55",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR005800",
+          "claim_id": "CL005800",
+          "policy_id": "P011320",
+          "claim_date": "2024-09-05",
+          "claim_amount": "-13447.8",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR005900",
+          "claim_id": "CL005900",
+          "policy_id": "P008249",
+          "claim_date": "2025-02-26",
+          "claim_amount": "-82216.1",
+          "claim_status": "OPEN",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR006000",
+          "claim_id": "CL006000",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2025-03-21",
+          "claim_amount": "-62499.12",
+          "claim_status": "INVALID",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_status_validity",
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR006100",
+          "claim_id": "CL006100",
+          "policy_id": "P005533",
+          "claim_date": "2025-07-09",
+          "claim_amount": "-23944.79",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR006200",
+          "claim_id": "CL006200",
+          "policy_id": "P007082",
+          "claim_date": "2025-01-07",
+          "claim_amount": "-22154.22",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR006250",
+          "claim_id": "CL006250",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2025-04-30",
+          "claim_amount": "10255.11",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR006300",
+          "claim_id": "CL006300",
+          "policy_id": "P023107",
+          "claim_date": "2025-06-12",
+          "claim_amount": "-28208.92",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR006400",
+          "claim_id": "CL006400",
+          "policy_id": "P003168",
+          "claim_date": "2025-02-23",
+          "claim_amount": "-67946.75",
+          "claim_status": "INVALID",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_status_validity"
+          ]
+        },
+        {
+          "row_id": "CLR006500",
+          "claim_id": "CL006500",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2024-10-27",
+          "claim_amount": "-87449.0",
+          "claim_status": "OPEN",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR006600",
+          "claim_id": "CL006600",
+          "policy_id": "P009878",
+          "claim_date": "2024-07-24",
+          "claim_amount": "-34263.33",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR006700",
+          "claim_id": "CL006700",
+          "policy_id": "P007556",
+          "claim_date": "2024-05-11",
+          "claim_amount": "-95533.62",
+          "claim_status": "OPEN",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR006750",
+          "claim_id": "CL006750",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2025-04-01",
+          "claim_amount": "45839.73",
+          "claim_status": "OPEN",
+          "_errors": [
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR006800",
+          "claim_id": "CL006800",
+          "policy_id": "P011014",
+          "claim_date": "2025-03-09",
+          "claim_amount": "-63232.52",
+          "claim_status": "INVALID",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_status_validity"
+          ]
+        },
+        {
+          "row_id": "CLR006900",
+          "claim_id": "CL006900",
+          "policy_id": "P013901",
+          "claim_date": "2025-02-05",
+          "claim_amount": "-56126.9",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR007000",
+          "claim_id": "CL007000",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2024-03-20",
+          "claim_amount": "-38046.0",
+          "claim_status": "OPEN",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR007100",
+          "claim_id": "CL007100",
+          "policy_id": "P019629",
+          "claim_date": "2025-02-04",
+          "claim_amount": "-89569.86",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR007200",
+          "claim_id": "CL007200",
+          "policy_id": "P023837",
+          "claim_date": "2024-12-30",
+          "claim_amount": "-44956.89",
+          "claim_status": "INVALID",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_status_validity"
+          ]
+        },
+        {
+          "row_id": "CLR007250",
+          "claim_id": "CL007250",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2024-07-29",
+          "claim_amount": "70736.85",
+          "claim_status": "OPEN",
+          "_errors": [
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR007300",
+          "claim_id": "CL007300",
+          "policy_id": "P000627",
+          "claim_date": "2025-04-10",
+          "claim_amount": "-11528.34",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR007400",
+          "claim_id": "CL007400",
+          "policy_id": "P015114",
+          "claim_date": "2024-08-06",
+          "claim_amount": "-74731.15",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR007500",
+          "claim_id": "CL007500",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2024-12-04",
+          "claim_amount": "-69275.46",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR007600",
+          "claim_id": "CL007600",
+          "policy_id": "P024531",
+          "claim_date": "2024-08-10",
+          "claim_amount": "-47488.62",
+          "claim_status": "INVALID",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_status_validity"
+          ]
+        },
+        {
+          "row_id": "CLR007700",
+          "claim_id": "CL007700",
+          "policy_id": "P008542",
+          "claim_date": "2024-09-25",
+          "claim_amount": "-85691.13",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR007750",
+          "claim_id": "CL007750",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2025-08-24",
+          "claim_amount": "93290.15",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR007800",
+          "claim_id": "CL007800",
+          "policy_id": "P007907",
+          "claim_date": "2025-01-31",
+          "claim_amount": "-6536.46",
+          "claim_status": "OPEN",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR007900",
+          "claim_id": "CL007900",
+          "policy_id": "P011281",
+          "claim_date": "2025-01-14",
+          "claim_amount": "-81068.27",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR008000",
+          "claim_id": "CL008000",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2024-09-16",
+          "claim_amount": "-39503.94",
+          "claim_status": "INVALID",
+          "_errors": [
+            "claim_amount_validity",
+            "claim_status_validity",
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR008100",
+          "claim_id": "CL008100",
+          "policy_id": "P017203",
+          "claim_date": "2024-10-26",
+          "claim_amount": "-51866.44",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR008200",
+          "claim_id": "CL008200",
+          "policy_id": "P020761",
+          "claim_date": "2025-08-04",
+          "claim_amount": "-82109.27",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        },
+        {
+          "row_id": "CLR008250",
+          "claim_id": "CL008250",
+          "policy_id": "UNKNOWN_POLICY",
+          "claim_date": "2025-06-27",
+          "claim_amount": "8043.1",
+          "claim_status": "PENDING",
+          "_errors": [
+            "claim_policy_integrity"
+          ]
+        },
+        {
+          "row_id": "CLR008300",
+          "claim_id": "CL008300",
+          "policy_id": "P006570",
+          "claim_date": "2024-11-09",
+          "claim_amount": "-86709.55",
+          "claim_status": "CLOSED",
+          "_errors": [
+            "claim_amount_validity"
+          ]
+        }
+      ],
+      "execution_seconds": 0.126
+    },
+    {
+      "table": "payments",
+      "input_records": 100000,
+      "valid_records": 99400,
+      "quarantined_records": 600,
+      "selected_rules": 2,
+      "total_rule_violations": 700,
+      "quality_score_pct": 99.4,
+      "rule_metrics": [
+        {
+          "rule": "payment_amount_validity",
+          "failed_records": 500,
+          "violations": 500,
+          "pass_rate_pct": 99.5
+        },
+        {
+          "rule": "payment_claim_integrity",
+          "failed_records": 200,
+          "violations": 200,
+          "pass_rate_pct": 99.8
+        }
+      ],
+      "quarantined_row_ids": [
+        "PYR000200",
+        "PYR000400",
+        "PYR000500",
+        "PYR000600",
+        "PYR000800",
+        "PYR001000",
+        "PYR001200",
+        "PYR001400",
+        "PYR001500",
+        "PYR001600",
+        "PYR001800",
+        "PYR002000",
+        "PYR002200",
+        "PYR002400",
+        "PYR002500",
+        "PYR002600",
+        "PYR002800",
+        "PYR003000",
+        "PYR003200",
+        "PYR003400",
+        "PYR003500",
+        "PYR003600",
+        "PYR003800",
+        "PYR004000",
+        "PYR004200",
+        "PYR004400",
+        "PYR004500",
+        "PYR004600",
+        "PYR004800",
+        "PYR005000",
+        "PYR005200",
+        "PYR005400",
+        "PYR005500",
+        "PYR005600",
+        "PYR005800",
+        "PYR006000",
+        "PYR006200",
+        "PYR006400",
+        "PYR006500",
+        "PYR006600",
+        "PYR006800",
+        "PYR007000",
+        "PYR007200",
+        "PYR007400",
+        "PYR007500",
+        "PYR007600",
+        "PYR007800",
+        "PYR008000",
+        "PYR008200",
+        "PYR008400",
+        "PYR008500",
+        "PYR008600",
+        "PYR008800",
+        "PYR009000",
+        "PYR009200",
+        "PYR009400",
+        "PYR009500",
+        "PYR009600",
+        "PYR009800",
+        "PYR010000",
+        "PYR010200",
+        "PYR010400",
+        "PYR010500",
+        "PYR010600",
+        "PYR010800",
+        "PYR011000",
+        "PYR011200",
+        "PYR011400",
+        "PYR011500",
+        "PYR011600",
+        "PYR011800",
+        "PYR012000",
+        "PYR012200",
+        "PYR012400",
+        "PYR012500",
+        "PYR012600",
+        "PYR012800",
+        "PYR013000",
+        "PYR013200",
+        "PYR013400",
+        "PYR013500",
+        "PYR013600",
+        "PYR013800",
+        "PYR014000",
+        "PYR014200",
+        "PYR014400",
+        "PYR014500",
+        "PYR014600",
+        "PYR014800",
+        "PYR015000",
+        "PYR015200",
+        "PYR015400",
+        "PYR015500",
+        "PYR015600",
+        "PYR015800",
+        "PYR016000",
+        "PYR016200",
+        "PYR016400",
+        "PYR016500",
+        "PYR016600",
+        "PYR016800",
+        "PYR017000",
+        "PYR017200",
+        "PYR017400",
+        "PYR017500",
+        "PYR017600",
+        "PYR017800",
+        "PYR018000",
+        "PYR018200",
+        "PYR018400",
+        "PYR018500",
+        "PYR018600",
+        "PYR018800",
+        "PYR019000",
+        "PYR019200",
+        "PYR019400",
+        "PYR019500",
+        "PYR019600",
+        "PYR019800",
+        "PYR020000",
+        "PYR020200",
+        "PYR020400",
+        "PYR020500",
+        "PYR020600",
+        "PYR020800",
+        "PYR021000",
+        "PYR021200",
+        "PYR021400",
+        "PYR021500",
+        "PYR021600",
+        "PYR021800",
+        "PYR022000",
+        "PYR022200",
+        "PYR022400",
+        "PYR022500",
+        "PYR022600",
+        "PYR022800",
+        "PYR023000",
+        "PYR023200",
+        "PYR023400",
+        "PYR023500",
+        "PYR023600",
+        "PYR023800",
+        "PYR024000",
+        "PYR024200",
+        "PYR024400",
+        "PYR024500",
+        "PYR024600",
+        "PYR024800",
+        "PYR025000",
+        "PYR025200",
+        "PYR025400",
+        "PYR025500",
+        "PYR025600",
+        "PYR025800",
+        "PYR026000",
+        "PYR026200",
+        "PYR026400",
+        "PYR026500",
+        "PYR026600",
+        "PYR026800",
+        "PYR027000",
+        "PYR027200",
+        "PYR027400",
+        "PYR027500",
+        "PYR027600",
+        "PYR027800",
+        "PYR028000",
+        "PYR028200",
+        "PYR028400",
+        "PYR028500",
+        "PYR028600",
+        "PYR028800",
+        "PYR029000",
+        "PYR029200",
+        "PYR029400",
+        "PYR029500",
+        "PYR029600",
+        "PYR029800",
+        "PYR030000",
+        "PYR030200",
+        "PYR030400",
+        "PYR030500",
+        "PYR030600",
+        "PYR030800",
+        "PYR031000",
+        "PYR031200",
+        "PYR031400",
+        "PYR031500",
+        "PYR031600",
+        "PYR031800",
+        "PYR032000",
+        "PYR032200",
+        "PYR032400",
+        "PYR032500",
+        "PYR032600",
+        "PYR032800",
+        "PYR033000",
+        "PYR033200",
+        "PYR033400",
+        "PYR033500",
+        "PYR033600",
+        "PYR033800",
+        "PYR034000",
+        "PYR034200",
+        "PYR034400",
+        "PYR034500",
+        "PYR034600",
+        "PYR034800",
+        "PYR035000",
+        "PYR035200",
+        "PYR035400",
+        "PYR035500",
+        "PYR035600",
+        "PYR035800",
+        "PYR036000",
+        "PYR036200",
+        "PYR036400",
+        "PYR036500",
+        "PYR036600",
+        "PYR036800",
+        "PYR037000",
+        "PYR037200",
+        "PYR037400",
+        "PYR037500",
+        "PYR037600",
+        "PYR037800",
+        "PYR038000",
+        "PYR038200",
+        "PYR038400",
+        "PYR038500",
+        "PYR038600",
+        "PYR038800",
+        "PYR039000",
+        "PYR039200",
+        "PYR039400",
+        "PYR039500",
+        "PYR039600",
+        "PYR039800",
+        "PYR040000",
+        "PYR040200",
+        "PYR040400",
+        "PYR040500",
+        "PYR040600",
+        "PYR040800",
+        "PYR041000",
+        "PYR041200",
+        "PYR041400",
+        "PYR041500",
+        "PYR041600",
+        "PYR041800",
+        "PYR042000",
+        "PYR042200",
+        "PYR042400",
+        "PYR042500",
+        "PYR042600",
+        "PYR042800",
+        "PYR043000",
+        "PYR043200",
+        "PYR043400",
+        "PYR043500",
+        "PYR043600",
+        "PYR043800",
+        "PYR044000",
+        "PYR044200",
+        "PYR044400",
+        "PYR044500",
+        "PYR044600",
+        "PYR044800",
+        "PYR045000",
+        "PYR045200",
+        "PYR045400",
+        "PYR045500",
+        "PYR045600",
+        "PYR045800",
+        "PYR046000",
+        "PYR046200",
+        "PYR046400",
+        "PYR046500",
+        "PYR046600",
+        "PYR046800",
+        "PYR047000",
+        "PYR047200",
+        "PYR047400",
+        "PYR047500",
+        "PYR047600",
+        "PYR047800",
+        "PYR048000",
+        "PYR048200",
+        "PYR048400",
+        "PYR048500",
+        "PYR048600",
+        "PYR048800",
+        "PYR049000",
+        "PYR049200",
+        "PYR049400",
+        "PYR049500",
+        "PYR049600",
+        "PYR049800",
+        "PYR050000",
+        "PYR050200",
+        "PYR050400",
+        "PYR050500",
+        "PYR050600",
+        "PYR050800",
+        "PYR051000",
+        "PYR051200",
+        "PYR051400",
+        "PYR051500",
+        "PYR051600",
+        "PYR051800",
+        "PYR052000",
+        "PYR052200",
+        "PYR052400",
+        "PYR052500",
+        "PYR052600",
+        "PYR052800",
+        "PYR053000",
+        "PYR053200",
+        "PYR053400",
+        "PYR053500",
+        "PYR053600",
+        "PYR053800",
+        "PYR054000",
+        "PYR054200",
+        "PYR054400",
+        "PYR054500",
+        "PYR054600",
+        "PYR054800",
+        "PYR055000",
+        "PYR055200",
+        "PYR055400",
+        "PYR055500",
+        "PYR055600",
+        "PYR055800",
+        "PYR056000",
+        "PYR056200",
+        "PYR056400",
+        "PYR056500",
+        "PYR056600",
+        "PYR056800",
+        "PYR057000",
+        "PYR057200",
+        "PYR057400",
+        "PYR057500",
+        "PYR057600",
+        "PYR057800",
+        "PYR058000",
+        "PYR058200",
+        "PYR058400",
+        "PYR058500",
+        "PYR058600",
+        "PYR058800",
+        "PYR059000",
+        "PYR059200",
+        "PYR059400",
+        "PYR059500",
+        "PYR059600",
+        "PYR059800",
+        "PYR060000",
+        "PYR060200",
+        "PYR060400",
+        "PYR060500",
+        "PYR060600",
+        "PYR060800",
+        "PYR061000",
+        "PYR061200",
+        "PYR061400",
+        "PYR061500",
+        "PYR061600",
+        "PYR061800",
+        "PYR062000",
+        "PYR062200",
+        "PYR062400",
+        "PYR062500",
+        "PYR062600",
+        "PYR062800",
+        "PYR063000",
+        "PYR063200",
+        "PYR063400",
+        "PYR063500",
+        "PYR063600",
+        "PYR063800",
+        "PYR064000",
+        "PYR064200",
+        "PYR064400",
+        "PYR064500",
+        "PYR064600",
+        "PYR064800",
+        "PYR065000",
+        "PYR065200",
+        "PYR065400",
+        "PYR065500",
+        "PYR065600",
+        "PYR065800",
+        "PYR066000",
+        "PYR066200",
+        "PYR066400",
+        "PYR066500",
+        "PYR066600",
+        "PYR066800",
+        "PYR067000",
+        "PYR067200",
+        "PYR067400",
+        "PYR067500",
+        "PYR067600",
+        "PYR067800",
+        "PYR068000",
+        "PYR068200",
+        "PYR068400",
+        "PYR068500",
+        "PYR068600",
+        "PYR068800",
+        "PYR069000",
+        "PYR069200",
+        "PYR069400",
+        "PYR069500",
+        "PYR069600",
+        "PYR069800",
+        "PYR070000",
+        "PYR070200",
+        "PYR070400",
+        "PYR070500",
+        "PYR070600",
+        "PYR070800",
+        "PYR071000",
+        "PYR071200",
+        "PYR071400",
+        "PYR071500",
+        "PYR071600",
+        "PYR071800",
+        "PYR072000",
+        "PYR072200",
+        "PYR072400",
+        "PYR072500",
+        "PYR072600",
+        "PYR072800",
+        "PYR073000",
+        "PYR073200",
+        "PYR073400",
+        "PYR073500",
+        "PYR073600",
+        "PYR073800",
+        "PYR074000",
+        "PYR074200",
+        "PYR074400",
+        "PYR074500",
+        "PYR074600",
+        "PYR074800",
+        "PYR075000",
+        "PYR075200",
+        "PYR075400",
+        "PYR075500",
+        "PYR075600",
+        "PYR075800",
+        "PYR076000",
+        "PYR076200",
+        "PYR076400",
+        "PYR076500",
+        "PYR076600",
+        "PYR076800",
+        "PYR077000",
+        "PYR077200",
+        "PYR077400",
+        "PYR077500",
+        "PYR077600",
+        "PYR077800",
+        "PYR078000",
+        "PYR078200",
+        "PYR078400",
+        "PYR078500",
+        "PYR078600",
+        "PYR078800",
+        "PYR079000",
+        "PYR079200",
+        "PYR079400",
+        "PYR079500",
+        "PYR079600",
+        "PYR079800",
+        "PYR080000",
+        "PYR080200",
+        "PYR080400",
+        "PYR080500",
+        "PYR080600",
+        "PYR080800",
+        "PYR081000",
+        "PYR081200",
+        "PYR081400",
+        "PYR081500",
+        "PYR081600",
+        "PYR081800",
+        "PYR082000",
+        "PYR082200",
+        "PYR082400",
+        "PYR082500",
+        "PYR082600",
+        "PYR082800",
+        "PYR083000",
+        "PYR083200",
+        "PYR083400",
+        "PYR083500",
+        "PYR083600",
+        "PYR083800",
+        "PYR084000",
+        "PYR084200",
+        "PYR084400",
+        "PYR084500",
+        "PYR084600",
+        "PYR084800",
+        "PYR085000",
+        "PYR085200",
+        "PYR085400",
+        "PYR085500",
+        "PYR085600",
+        "PYR085800",
+        "PYR086000",
+        "PYR086200",
+        "PYR086400",
+        "PYR086500",
+        "PYR086600",
+        "PYR086800",
+        "PYR087000",
+        "PYR087200",
+        "PYR087400",
+        "PYR087500",
+        "PYR087600",
+        "PYR087800",
+        "PYR088000",
+        "PYR088200",
+        "PYR088400",
+        "PYR088500",
+        "PYR088600",
+        "PYR088800",
+        "PYR089000",
+        "PYR089200",
+        "PYR089400",
+        "PYR089500",
+        "PYR089600",
+        "PYR089800",
+        "PYR090000",
+        "PYR090200",
+        "PYR090400",
+        "PYR090500",
+        "PYR090600",
+        "PYR090800",
+        "PYR091000",
+        "PYR091200",
+        "PYR091400",
+        "PYR091500",
+        "PYR091600",
+        "PYR091800",
+        "PYR092000",
+        "PYR092200",
+        "PYR092400",
+        "PYR092500",
+        "PYR092600",
+        "PYR092800",
+        "PYR093000",
+        "PYR093200",
+        "PYR093400",
+        "PYR093500",
+        "PYR093600",
+        "PYR093800",
+        "PYR094000",
+        "PYR094200",
+        "PYR094400",
+        "PYR094500",
+        "PYR094600",
+        "PYR094800",
+        "PYR095000",
+        "PYR095200",
+        "PYR095400",
+        "PYR095500",
+        "PYR095600",
+        "PYR095800",
+        "PYR096000",
+        "PYR096200",
+        "PYR096400",
+        "PYR096500",
+        "PYR096600",
+        "PYR096800",
+        "PYR097000",
+        "PYR097200",
+        "PYR097400",
+        "PYR097500",
+        "PYR097600",
+        "PYR097800",
+        "PYR098000",
+        "PYR098200",
+        "PYR098400",
+        "PYR098500",
+        "PYR098600",
+        "PYR098800",
+        "PYR099000",
+        "PYR099200",
+        "PYR099400",
+        "PYR099500",
+        "PYR099600",
+        "PYR099800",
+        "PYR100000"
+      ],
+      "quarantine_sample": [
+        {
+          "row_id": "PYR000200",
+          "payment_id": "PAY000200",
+          "claim_id": "CL024480",
+          "payment_date": "2025-09-16",
+          "payment_amount": "-2301.06",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR000400",
+          "payment_id": "PAY000400",
+          "claim_id": "CL037417",
+          "payment_date": "2025-01-20",
+          "payment_amount": "-4589.33",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR000500",
+          "payment_id": "PAY000500",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2024-10-31",
+          "payment_amount": "3629.68",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR000600",
+          "payment_id": "PAY000600",
+          "claim_id": "CL033584",
+          "payment_date": "2025-06-19",
+          "payment_amount": "-3886.03",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR000800",
+          "payment_id": "PAY000800",
+          "claim_id": "CL046673",
+          "payment_date": "2024-10-29",
+          "payment_amount": "-1073.87",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR001000",
+          "payment_id": "PAY001000",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2024-12-07",
+          "payment_amount": "-4210.25",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity",
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR001200",
+          "payment_id": "PAY001200",
+          "claim_id": "CL011751",
+          "payment_date": "2025-03-09",
+          "payment_amount": "-1760.7",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR001400",
+          "payment_id": "PAY001400",
+          "claim_id": "CL027431",
+          "payment_date": "2024-03-27",
+          "payment_amount": "-671.43",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR001500",
+          "payment_id": "PAY001500",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2024-10-16",
+          "payment_amount": "4470.42",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR001600",
+          "payment_id": "PAY001600",
+          "claim_id": "CL044458",
+          "payment_date": "2024-09-09",
+          "payment_amount": "-4389.52",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR001800",
+          "payment_id": "PAY001800",
+          "claim_id": "CL012720",
+          "payment_date": "2024-12-24",
+          "payment_amount": "-4417.64",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR002000",
+          "payment_id": "PAY002000",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2025-03-28",
+          "payment_amount": "-3660.78",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity",
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR002200",
+          "payment_id": "PAY002200",
+          "claim_id": "CL042375",
+          "payment_date": "2025-07-21",
+          "payment_amount": "-456.9",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR002400",
+          "payment_id": "PAY002400",
+          "claim_id": "CL014245",
+          "payment_date": "2025-01-31",
+          "payment_amount": "-3579.86",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR002500",
+          "payment_id": "PAY002500",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2024-11-22",
+          "payment_amount": "449.78",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR002600",
+          "payment_id": "PAY002600",
+          "claim_id": "CL009267",
+          "payment_date": "2024-09-27",
+          "payment_amount": "-2718.62",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR002800",
+          "payment_id": "PAY002800",
+          "claim_id": "CL006354",
+          "payment_date": "2024-07-02",
+          "payment_amount": "-3890.93",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR003000",
+          "payment_id": "PAY003000",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2024-04-24",
+          "payment_amount": "-543.12",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity",
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR003200",
+          "payment_id": "PAY003200",
+          "claim_id": "CL004028",
+          "payment_date": "2024-07-06",
+          "payment_amount": "-2998.07",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR003400",
+          "payment_id": "PAY003400",
+          "claim_id": "CL010199",
+          "payment_date": "2024-11-10",
+          "payment_amount": "-249.98",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR003500",
+          "payment_id": "PAY003500",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2025-04-17",
+          "payment_amount": "1327.95",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR003600",
+          "payment_id": "PAY003600",
+          "claim_id": "CL000997",
+          "payment_date": "2025-01-26",
+          "payment_amount": "-3361.51",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR003800",
+          "payment_id": "PAY003800",
+          "claim_id": "CL030512",
+          "payment_date": "2025-05-27",
+          "payment_amount": "-2010.47",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR004000",
+          "payment_id": "PAY004000",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2025-02-12",
+          "payment_amount": "-1783.15",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity",
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR004200",
+          "payment_id": "PAY004200",
+          "claim_id": "CL021330",
+          "payment_date": "2025-07-25",
+          "payment_amount": "-2191.24",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR004400",
+          "payment_id": "PAY004400",
+          "claim_id": "CL020380",
+          "payment_date": "2024-03-31",
+          "payment_amount": "-2787.65",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR004500",
+          "payment_id": "PAY004500",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2024-02-28",
+          "payment_amount": "530.96",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR004600",
+          "payment_id": "PAY004600",
+          "claim_id": "CL042071",
+          "payment_date": "2025-08-15",
+          "payment_amount": "-990.59",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR004800",
+          "payment_id": "PAY004800",
+          "claim_id": "CL008123",
+          "payment_date": "2024-08-27",
+          "payment_amount": "-431.62",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR005000",
+          "payment_id": "PAY005000",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2025-01-16",
+          "payment_amount": "-142.9",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity",
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR005200",
+          "payment_id": "PAY005200",
+          "claim_id": "CL018452",
+          "payment_date": "2025-01-18",
+          "payment_amount": "-1162.06",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR005400",
+          "payment_id": "PAY005400",
+          "claim_id": "CL034495",
+          "payment_date": "2025-04-19",
+          "payment_amount": "-1425.38",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR005500",
+          "payment_id": "PAY005500",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2024-04-20",
+          "payment_amount": "731.92",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR005600",
+          "payment_id": "PAY005600",
+          "claim_id": "CL001265",
+          "payment_date": "2025-06-15",
+          "payment_amount": "-2804.59",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR005800",
+          "payment_id": "PAY005800",
+          "claim_id": "CL012246",
+          "payment_date": "2025-06-09",
+          "payment_amount": "-3556.71",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR006000",
+          "payment_id": "PAY006000",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2025-02-13",
+          "payment_amount": "-750.98",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity",
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR006200",
+          "payment_id": "PAY006200",
+          "claim_id": "CL005283",
+          "payment_date": "2025-02-10",
+          "payment_amount": "-4702.52",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR006400",
+          "payment_id": "PAY006400",
+          "claim_id": "CL032836",
+          "payment_date": "2024-07-01",
+          "payment_amount": "-2703.09",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR006500",
+          "payment_id": "PAY006500",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2025-01-26",
+          "payment_amount": "2930.15",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR006600",
+          "payment_id": "PAY006600",
+          "claim_id": "CL048669",
+          "payment_date": "2025-05-13",
+          "payment_amount": "-1532.19",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR006800",
+          "payment_id": "PAY006800",
+          "claim_id": "CL049624",
+          "payment_date": "2025-01-12",
+          "payment_amount": "-4107.26",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR007000",
+          "payment_id": "PAY007000",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2024-10-29",
+          "payment_amount": "-4779.67",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity",
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR007200",
+          "payment_id": "PAY007200",
+          "claim_id": "CL008437",
+          "payment_date": "2024-05-06",
+          "payment_amount": "-399.29",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR007400",
+          "payment_id": "PAY007400",
+          "claim_id": "CL046732",
+          "payment_date": "2024-08-23",
+          "payment_amount": "-3674.29",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR007500",
+          "payment_id": "PAY007500",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2024-04-11",
+          "payment_amount": "2233.61",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR007600",
+          "payment_id": "PAY007600",
+          "claim_id": "CL040695",
+          "payment_date": "2025-03-02",
+          "payment_amount": "-2870.59",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR007800",
+          "payment_id": "PAY007800",
+          "claim_id": "CL037625",
+          "payment_date": "2025-08-05",
+          "payment_amount": "-4790.16",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR008000",
+          "payment_id": "PAY008000",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2024-09-20",
+          "payment_amount": "-2940.03",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity",
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR008200",
+          "payment_id": "PAY008200",
+          "claim_id": "CL009523",
+          "payment_date": "2025-03-28",
+          "payment_amount": "-345.43",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR008400",
+          "payment_id": "PAY008400",
+          "claim_id": "CL009306",
+          "payment_date": "2025-09-28",
+          "payment_amount": "-3122.37",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR008500",
+          "payment_id": "PAY008500",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2025-07-20",
+          "payment_amount": "1958.75",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR008600",
+          "payment_id": "PAY008600",
+          "claim_id": "CL005347",
+          "payment_date": "2025-04-20",
+          "payment_amount": "-3404.67",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR008800",
+          "payment_id": "PAY008800",
+          "claim_id": "CL024715",
+          "payment_date": "2025-01-04",
+          "payment_amount": "-296.78",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR009000",
+          "payment_id": "PAY009000",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2025-02-16",
+          "payment_amount": "-344.2",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity",
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR009200",
+          "payment_id": "PAY009200",
+          "claim_id": "CL006498",
+          "payment_date": "2025-03-11",
+          "payment_amount": "-1583.47",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR009400",
+          "payment_id": "PAY009400",
+          "claim_id": "CL033668",
+          "payment_date": "2024-10-09",
+          "payment_amount": "-3500.91",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR009500",
+          "payment_id": "PAY009500",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2024-10-04",
+          "payment_amount": "1340.18",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR009600",
+          "payment_id": "PAY009600",
+          "claim_id": "CL017716",
+          "payment_date": "2024-10-27",
+          "payment_amount": "-4250.56",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR009800",
+          "payment_id": "PAY009800",
+          "claim_id": "CL026674",
+          "payment_date": "2024-12-27",
+          "payment_amount": "-3571.88",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR010000",
+          "payment_id": "PAY010000",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2024-12-04",
+          "payment_amount": "-973.83",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity",
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR010200",
+          "payment_id": "PAY010200",
+          "claim_id": "CL006040",
+          "payment_date": "2025-05-12",
+          "payment_amount": "-1970.66",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR010400",
+          "payment_id": "PAY010400",
+          "claim_id": "CL040589",
+          "payment_date": "2025-01-13",
+          "payment_amount": "-2160.29",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR010500",
+          "payment_id": "PAY010500",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2025-07-02",
+          "payment_amount": "1718.01",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR010600",
+          "payment_id": "PAY010600",
+          "claim_id": "CL007220",
+          "payment_date": "2024-06-02",
+          "payment_amount": "-2196.21",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR010800",
+          "payment_id": "PAY010800",
+          "claim_id": "CL010658",
+          "payment_date": "2025-02-06",
+          "payment_amount": "-2734.73",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR011000",
+          "payment_id": "PAY011000",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2024-07-30",
+          "payment_amount": "-3165.59",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity",
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR011200",
+          "payment_id": "PAY011200",
+          "claim_id": "CL042330",
+          "payment_date": "2024-02-29",
+          "payment_amount": "-292.67",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR011400",
+          "payment_id": "PAY011400",
+          "claim_id": "CL041090",
+          "payment_date": "2025-06-08",
+          "payment_amount": "-1794.53",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR011500",
+          "payment_id": "PAY011500",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2025-05-21",
+          "payment_amount": "170.46",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR011600",
+          "payment_id": "PAY011600",
+          "claim_id": "CL008576",
+          "payment_date": "2025-04-09",
+          "payment_amount": "-4911.35",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR011800",
+          "payment_id": "PAY011800",
+          "claim_id": "CL046575",
+          "payment_date": "2025-03-22",
+          "payment_amount": "-264.41",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR012000",
+          "payment_id": "PAY012000",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2025-05-29",
+          "payment_amount": "-11.91",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity",
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR012200",
+          "payment_id": "PAY012200",
+          "claim_id": "CL028203",
+          "payment_date": "2024-10-29",
+          "payment_amount": "-3815.16",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR012400",
+          "payment_id": "PAY012400",
+          "claim_id": "CL011768",
+          "payment_date": "2025-01-25",
+          "payment_amount": "-1231.99",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR012500",
+          "payment_id": "PAY012500",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2025-05-29",
+          "payment_amount": "4842.39",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR012600",
+          "payment_id": "PAY012600",
+          "claim_id": "CL033427",
+          "payment_date": "2024-12-23",
+          "payment_amount": "-2068.9",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR012800",
+          "payment_id": "PAY012800",
+          "claim_id": "CL012697",
+          "payment_date": "2024-10-20",
+          "payment_amount": "-4291.05",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR013000",
+          "payment_id": "PAY013000",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2025-06-19",
+          "payment_amount": "-2456.82",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity",
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR013200",
+          "payment_id": "PAY013200",
+          "claim_id": "CL022534",
+          "payment_date": "2025-05-05",
+          "payment_amount": "-617.11",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR013400",
+          "payment_id": "PAY013400",
+          "claim_id": "CL010721",
+          "payment_date": "2025-02-09",
+          "payment_amount": "-438.45",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR013500",
+          "payment_id": "PAY013500",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2024-09-05",
+          "payment_amount": "1389.5",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR013600",
+          "payment_id": "PAY013600",
+          "claim_id": "CL006067",
+          "payment_date": "2025-08-04",
+          "payment_amount": "-226.78",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR013800",
+          "payment_id": "PAY013800",
+          "claim_id": "CL039952",
+          "payment_date": "2025-06-06",
+          "payment_amount": "-4308.26",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR014000",
+          "payment_id": "PAY014000",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2024-05-30",
+          "payment_amount": "-3633.29",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity",
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR014200",
+          "payment_id": "PAY014200",
+          "claim_id": "CL039979",
+          "payment_date": "2024-11-30",
+          "payment_amount": "-3971.69",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR014400",
+          "payment_id": "PAY014400",
+          "claim_id": "CL010869",
+          "payment_date": "2024-12-03",
+          "payment_amount": "-2272.24",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR014500",
+          "payment_id": "PAY014500",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2024-10-30",
+          "payment_amount": "4250.76",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR014600",
+          "payment_id": "PAY014600",
+          "claim_id": "CL020109",
+          "payment_date": "2024-07-31",
+          "payment_amount": "-4037.54",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR014800",
+          "payment_id": "PAY014800",
+          "claim_id": "CL041289",
+          "payment_date": "2025-05-01",
+          "payment_amount": "-2639.09",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR015000",
+          "payment_id": "PAY015000",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2025-06-10",
+          "payment_amount": "-2736.02",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity",
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR015200",
+          "payment_id": "PAY015200",
+          "claim_id": "CL000022",
+          "payment_date": "2024-06-08",
+          "payment_amount": "-3778.49",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR015400",
+          "payment_id": "PAY015400",
+          "claim_id": "CL007748",
+          "payment_date": "2025-02-10",
+          "payment_amount": "-3773.3",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR015500",
+          "payment_id": "PAY015500",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2024-11-21",
+          "payment_amount": "3692.15",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR015600",
+          "payment_id": "PAY015600",
+          "claim_id": "CL030838",
+          "payment_date": "2025-01-28",
+          "payment_amount": "-1772.66",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR015800",
+          "payment_id": "PAY015800",
+          "claim_id": "CL040169",
+          "payment_date": "2024-05-14",
+          "payment_amount": "-2601.42",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR016000",
+          "payment_id": "PAY016000",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2025-02-27",
+          "payment_amount": "-2110.41",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity",
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR016200",
+          "payment_id": "PAY016200",
+          "claim_id": "CL015084",
+          "payment_date": "2024-03-09",
+          "payment_amount": "-3312.43",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR016400",
+          "payment_id": "PAY016400",
+          "claim_id": "CL045607",
+          "payment_date": "2024-05-30",
+          "payment_amount": "-4367.0",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        },
+        {
+          "row_id": "PYR016500",
+          "payment_id": "PAY016500",
+          "claim_id": "UNKNOWN_CLAIM",
+          "payment_date": "2025-02-06",
+          "payment_amount": "3011.83",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_claim_integrity"
+          ]
+        },
+        {
+          "row_id": "PYR016600",
+          "payment_id": "PAY016600",
+          "claim_id": "CL035629",
+          "payment_date": "2024-12-13",
+          "payment_amount": "-1619.12",
+          "payment_status": "PROCESSED",
+          "_errors": [
+            "payment_amount_validity"
+          ]
+        }
+      ],
+      "execution_seconds": 0.447
+    }
+  ]
+}

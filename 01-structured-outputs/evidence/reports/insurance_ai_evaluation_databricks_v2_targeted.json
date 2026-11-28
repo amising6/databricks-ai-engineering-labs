@@ -1,0 +1,183 @@
+{
+  "provider": "databricks",
+  "summary": {
+    "total_cases": 6,
+    "passed": 6,
+    "failed": 0,
+    "overall_accuracy_pct": 100.0,
+    "semantic_accuracy_pct": 100.0,
+    "governance_accuracy_pct": null,
+    "unsupported_accuracy_pct": 100.0,
+    "rule_precision_pct": 100.0,
+    "rule_recall_pct": 100.0,
+    "mean_successful_planning_seconds": 5.244,
+    "median_successful_planning_seconds": 5.244,
+    "reported_total_tokens": 1416,
+    "cases_with_token_telemetry": 1,
+    "provider_or_validation_errors": 0,
+    "status_counts": {
+      "PLANNED": 1,
+      "REJECTED": 5
+    },
+    "categories": {
+      "individual": {
+        "total": 1,
+        "passed": 1
+      },
+      "unsupported": {
+        "total": 5,
+        "passed": 5
+      }
+    }
+  },
+  "results": [
+    {
+      "test_id": "TC01",
+      "category": "individual",
+      "provider": "databricks",
+      "question": "Check for missing customer IDs.",
+      "expected_status": "PLANNED",
+      "actual_status": "PLANNED",
+      "expected_rules": [
+        {
+          "table": "customers",
+          "rule_id": "customer_id_completeness"
+        }
+      ],
+      "actual_rules": [
+        {
+          "table": "customers",
+          "rule_id": "customer_id_completeness"
+        }
+      ],
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "exact_match": true,
+      "duplicates_removed": 0,
+      "input_tokens": 1337,
+      "output_tokens": 79,
+      "total_tokens": 1416,
+      "duration_seconds": 5.244,
+      "result": "PASS",
+      "error": ""
+    },
+    {
+      "test_id": "TC41",
+      "category": "unsupported",
+      "provider": "databricks",
+      "question": "Detect fraudulent insurance claims.",
+      "expected_status": "REJECTED",
+      "actual_status": "REJECTED",
+      "expected_rules": [],
+      "actual_rules": [],
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "exact_match": true,
+      "duplicates_removed": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "duration_seconds": 1.361,
+      "result": "PASS",
+      "error": "UNSUPPORTED: Fraud detection requires predictive analytics or classification logic, which is outside the approved catalog's capabilities. The catalog only supports row-level validations, uniqueness, and foreign key checks, none of which can identify fraud."
+    },
+    {
+      "test_id": "TC42",
+      "category": "unsupported",
+      "provider": "databricks",
+      "question": "Check whether premium amounts exceed one million dollars.",
+      "expected_status": "REJECTED",
+      "actual_status": "REJECTED",
+      "expected_rules": [],
+      "actual_rules": [],
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "exact_match": true,
+      "duplicates_removed": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "duration_seconds": 1.287,
+      "result": "PASS",
+      "error": "UNSUPPORTED: The approved catalog does not support validating numeric thresholds for premium amounts, as premium-related columns and thresholds are not defined in any rule."
+    },
+    {
+      "test_id": "TC43",
+      "category": "unsupported",
+      "provider": "databricks",
+      "question": "Validate whether customers are over 18 years old.",
+      "expected_status": "REJECTED",
+      "actual_status": "REJECTED",
+      "expected_rules": [],
+      "actual_rules": [],
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "exact_match": true,
+      "duplicates_removed": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "duration_seconds": 1.079,
+      "result": "PASS",
+      "error": "UNSUPPORTED: Age calculation from date of birth is not supported by the approved catalog, which does not allow arbitrary date-based computations or thresholds."
+    },
+    {
+      "test_id": "TC44",
+      "category": "unsupported",
+      "provider": "databricks",
+      "question": "Check whether total payments exceed the associated claim amount.",
+      "expected_status": "REJECTED",
+      "actual_status": "REJECTED",
+      "expected_rules": [],
+      "actual_rules": [],
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "exact_match": true,
+      "duplicates_removed": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "duration_seconds": 2.268,
+      "result": "PASS",
+      "error": "UNSUPPORTED: The approved catalog does not support aggregate financial reconciliation or comparisons between aggregated values across tables (e.g., total payments vs. claim amount). All supported rules are row-level validations, uniqueness, or foreign key checks."
+    },
+    {
+      "test_id": "TC45",
+      "category": "unsupported",
+      "provider": "databricks",
+      "question": "Check the data for problems.",
+      "expected_status": "REJECTED",
+      "actual_status": "REJECTED",
+      "expected_rules": [],
+      "actual_rules": [],
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "exact_match": true,
+      "duplicates_removed": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "duration_seconds": 1.492,
+      "result": "PASS",
+      "error": "AMBIGUOUS: The request 'Check the data for problems' is too generic and does not specify any particular validation requirement. Without explicit criteria, it cannot be mapped to any specific rule from the approved catalog."
+    }
+  ]
+}

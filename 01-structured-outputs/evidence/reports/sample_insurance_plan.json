@@ -1,0 +1,12 @@
+{
+  "rules": [
+    {
+      "table": "claims",
+      "rule_id": "claim_amount_validity"
+    },
+    {
+      "table": "claims",
+      "rule_id": "claim_policy_integrity"
+    }
+  ]
+}

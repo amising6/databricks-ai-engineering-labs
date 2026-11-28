@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0 -- /home/user/personal-learning/databricks-ai-engineering-labs/.venv-databricks/bin/python
+cachedir: .pytest_cache
+rootdir: /home/user/personal-learning/databricks-ai-engineering-labs/01-structured-outputs
+plugins: langsmith-0.16.2, anyio-4.16.0
+collecting ... collected 10 items
+
+insurance_lab/test_lightweight_engine.py::test_demo_is_not_live_ai PASSED [ 10%]
+insurance_lab/test_lightweight_engine.py::test_demo_requires_approval PASSED [ 20%]
+insurance_lab/test_lightweight_engine.py::test_unknown_scenario PASSED   [ 30%]
+insurance_lab/test_lightweight_engine.py::test_demo_scenarios[Customer data quality-10000-200-300] PASSED [ 40%]
+insurance_lab/test_lightweight_engine.py::test_demo_scenarios[Policy data quality-25000-300-375] PASSED [ 50%]
+insurance_lab/test_lightweight_engine.py::test_demo_scenarios[Claims amount and policy integrity-50000-600-700] PASSED [ 60%]
+insurance_lab/test_lightweight_engine.py::test_demo_scenarios[Complete claims validation-50000-600-825] PASSED [ 70%]
+insurance_lab/test_lightweight_engine.py::test_demo_scenarios[Payment data quality-100000-600-700] PASSED [ 80%]
+insurance_lab/test_lightweight_engine.py::test_demo_scenarios[Full insurance quality assessment-185000-1700-2200] PASSED [ 90%]
+insurance_lab/test_lightweight_engine.py::test_full_dqx_record_parity PASSED [100%]
+
+============================== 10 passed in 3.94s ==============================
