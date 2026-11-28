@@ -2,7 +2,7 @@
 
 Practical enterprise AI engineering tutorials by Amit Kumar Singh, part of [Data Engineering Copilot](https://dataengineeringcopilot.com).
 
-## Lab 01 — Governed AI Data Quality Studio
+## Lab 01  Governed AI Data Quality Studio
 
 Build a structured AI planner that selects approved quality rules, requires human review, and executes deterministic checks with Databricks Labs DQX. The public Streamlit demonstration uses predefined scenarios and a lightweight Python engine, not live AI inference.
 
