@@ -419,6 +419,7 @@ st.sidebar.caption(
 page = st.sidebar.radio(
     "Workspace",
     [
+        "Start Here",
         "Overview",
         "Synthetic Data Generator",
         "AI Rule Builder",
@@ -433,6 +434,15 @@ page = st.sidebar.radio(
 )
 
 st.sidebar.divider()
+
+st.sidebar.button(
+    "Start guided walkthrough",
+    key="return_to_guide",
+    on_click=lambda: st.session_state.update(
+        workspace_page="Start Here"
+    ),
+    use_container_width=True
+)
 
 if LOCAL_MODE:
     st.sidebar.success("Local advanced mode")
@@ -467,7 +477,285 @@ st.caption(
 )
 
 
-if page == "Overview":
+# GUIDED_WALKTHROUGH_V1
+
+if page == "Start Here":
+
+    st.subheader("Your hands-on data quality journey")
+
+    st.markdown("""
+    Welcome to **Governed AI Data Quality Studio**.
+
+    Follow this guided walkthrough to generate insurance
+    data, select quality rules, approve a validation plan
+    and investigate actual data quality results.
+
+    **No Databricks account, credentials or local
+    installation are required for the public demo.**
+    """)
+
+    st.info(
+        "Public mode uses predefined planning scenarios "
+        "and a lightweight Python validation engine. "
+        "Live AI and native Databricks DQX are available "
+        "through the accompanying engineering implementation."
+    )
+
+    ready = dataset_ready()
+    planned = "review" in st.session_state
+    approved = "approval" in st.session_state
+    executed = "result" in st.session_state
+
+    completed = sum([
+        ready,
+        planned,
+        approved,
+        executed
+    ])
+
+    st.progress(
+        completed / 4,
+        text=f"Workflow progress: {completed} of 4 milestones"
+    )
+
+    def open_page(target):
+        st.session_state.workspace_page = target
+
+    steps = [
+        (
+            "1. Generate synthetic insurance data",
+            "Synthetic Data Generator",
+            "Generate 185,000 synthetic records",
+            "Create customers, policies, claims and "
+            "payments using a reproducible random seed.",
+            "Click Generate 185,000 synthetic records. "
+            "Wait for the success message and inspect "
+            "the generated datasets.",
+            ready
+        ),
+        (
+            "2. Build your quality plan",
+            "AI Rule Builder",
+            "Generate quality plan",
+            "Select the validation rules that address "
+            "your business requirement.",
+            "Keep Public demo as the planning provider. "
+            "Select Full insurance quality assessment "
+            "from the scenario dropdown. "
+            "Click Generate quality plan.",
+            planned
+        ),
+        (
+            "3. Review and approve",
+            "Human Approval",
+            "Approve quality plan",
+            "Inspect the selected rules, compiled metadata "
+            "and SHA-256 approval fingerprint.",
+            "Select the checkbox confirming that you "
+            "reviewed the rules. Then click "
+            "Approve quality plan.",
+            approved
+        ),
+        (
+            "4. Execute approved rules",
+            "Quality Execution",
+            "Execute approved rules",
+            "Run deterministic validation against the "
+            "generated insurance datasets.",
+            "Keep Lightweight Python as the execution "
+            "engine and click Execute approved rules.",
+            executed
+        ),
+        (
+            "5. Analyze quality results",
+            "Quality Dashboard",
+            "View quality dashboard",
+            "Inspect quality scores, rule violations "
+            "and quarantined records.",
+            "Review the dataset scorecard, charts and "
+            "quarantine explorer. Download the CSV "
+            "or JSON execution reports if needed.",
+            None
+        ),
+        (
+            "6. Explore AI observability",
+            "AI Observability",
+            "Explore observability",
+            "Understand planning telemetry and historical "
+            "live AI measurements.",
+            "Review provider information, token counts "
+            "and historical benchmark results. "
+            "Public demo token usage is zero because "
+            "no live model is invoked.",
+            None
+        ),
+        (
+            "7. Review execution history",
+            "Execution History",
+            "Explore execution history",
+            "Inspect completed runs and audit events.",
+            "Expand Audit event details and download "
+            "the session audit history.",
+            None
+        )
+    ]
+
+    st.markdown("### Guided walkthrough")
+
+    for i, (
+        title, target, action, description,
+        instructions, done
+    ) in enumerate(steps):
+
+        with st.container(border=True):
+
+            left, right = st.columns([4, 1])
+
+            with left:
+                st.markdown(f"#### {title}")
+
+            with right:
+                if done is True:
+                    st.success("Completed")
+                elif done is False:
+                    st.caption("Pending")
+                else:
+                    st.caption("Explore")
+
+            st.write(description)
+            st.markdown(f"**What to do:** {instructions}")
+
+            st.button(
+                f"Open {target}",
+                key=f"guide_step_{i}",
+                on_click=open_page,
+                args=(target,),
+                use_container_width=True
+            )
+
+    if executed:
+
+        st.success(
+            "Congratulations! You have completed "
+            "the governed quality execution workflow."
+        )
+
+        st.subheader("Your execution results")
+
+        display_metrics(st.session_state.result)
+
+    st.divider()
+
+    st.subheader("Expected full-dataset benchmark")
+
+    st.caption(
+        "Historical verified results for the complete "
+        "insurance assessment. Select all ten rules "
+        "to reproduce this benchmark."
+    )
+
+    a, b, c, d = st.columns(4)
+
+    a.metric("Records", "185,000")
+    b.metric("Valid", "183,300")
+    c.metric("Quarantined", "1,700")
+    d.metric("Quality", "99.08%")
+
+    st.markdown("""
+    | Metric | Expected result |
+    |---|---:|
+    | Approved validation rules | 10 |
+    | Injected defects | 2,100 |
+    | Rule violations | 2,200 |
+    | False-positive quarantined rows | 0 |
+    | False-negative quarantined rows | 0 |
+
+    Injected defects, rule violations and quarantined
+    records are different measurements. A record can
+    violate multiple rules, and uniqueness checks can
+    flag both copies of a duplicated identifier.
+    """)
+
+    st.divider()
+
+    st.subheader("Reproduce native Databricks execution")
+
+    st.markdown("""
+    Ready to move beyond the public demonstration?
+
+    The open-source repository contains two executable
+    Databricks notebooks, the complete synthetic data
+    generator, approved DQX rules, live AI planners,
+    benchmark evidence and automated tests.
+    """)
+
+    st.link_button(
+        "Open GitHub repository",
+        "https://github.com/amising6/"
+        "databricks-ai-engineering-labs"
+    )
+
+    st.link_button(
+        "Open Databricks notebooks",
+        "https://github.com/amising6/"
+        "databricks-ai-engineering-labs/tree/main/"
+        "01-structured-outputs/notebooks"
+    )
+
+    st.markdown("""
+    **Databricks reproduction steps**
+
+    1. Open the GitHub notebooks directory.
+    2. Download both `.ipynb` notebook files.
+    3. Open your Databricks workspace.
+    4. Import the notebooks into your workspace.
+    5. Attach compatible interactive compute.
+    6. Start with `02_insurance_dqx_demo.ipynb`.
+    7. Install the notebook dependencies.
+    8. Restart Python when instructed.
+    9. Configure an accessible Unity Catalog catalog,
+       schema and writable volume.
+    10. Run the notebook cells in sequence.
+    11. Review the quality scorecard and quarantine data.
+    12. Run `01_governed_ai_data_quality.ipynb`
+        to explore live AI planning and human approval.
+
+    Live AI execution requires an available model
+    serving endpoint and appropriate permissions.
+    """)
+
+    st.code(
+        "%pip install databricks-labs-dqx==0.16.0 "
+        "pydantic==2.14.4",
+        language="python"
+    )
+
+    with st.expander("Reproduce locally using Python"):
+
+        st.code(
+            "git clone https://github.com/amising6/"
+            "databricks-ai-engineering-labs.git\n"
+            "cd databricks-ai-engineering-labs/"
+            "01-structured-outputs\n"
+            "python3.12 -m venv .venv\n"
+            "source .venv/bin/activate\n"
+            "pip install -r requirements.txt\n"
+            "python -m streamlit run app.py",
+            language="bash"
+        )
+
+        st.caption(
+            "These commands launch the credential-free "
+            "demo. Native Spark and live AI require "
+            "the additional documented dependencies."
+        )
+
+    st.link_button(
+        "Explore Data Engineering Copilot",
+        "https://dataengineeringcopilot.com/agentic-ai"
+    )
+
+elif page == "Overview":
 
     st.subheader("Engineering benchmark")
 
@@ -502,7 +790,7 @@ if page == "Overview":
 
     a, b, c = st.columns(3)
 
-    a.metric("Verified regression tests", "58")
+    a.metric("Verified regression tests", "83")
     b.metric("Approved quality rules", "10")
     c.metric("Verified live AI providers", "2")
 
@@ -1313,7 +1601,7 @@ For Databricks AI, configure workspace authentication.
 
     st.code(
         "python -m pytest -q "
-        "--ignore=test_databricks_models.py",
+        "--ignore=smoke_databricks_models.py",
         language="bash"
     )
 
@@ -1345,6 +1633,7 @@ def navigate(target):
 
 
 workflow_pages = [
+    "Start Here",
     "Overview",
     "Synthetic Data Generator",
     "AI Rule Builder",
